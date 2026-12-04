@@ -1,0 +1,31 @@
+﻿variable,symptom_original_zenodo,symptom_es,fault_class,system,source_note
+s01_a,ABS light stays on,La luz del ABS permanece encendida,ABS Wheel Speed Sensor,Sistema ABS,Síntoma literal del registro Zenodo
+s01_b,Erratic speedometer,Velocímetro errático,ABS Wheel Speed Sensor,Sistema ABS,Síntoma literal del registro Zenodo
+s02_a,Brake pulling to one side,El vehículo se desvía hacia un lado al frenar,Brake Caliper,Sistema de frenos,Síntoma literal del registro Zenodo
+s02_b,Brake dragging,Freno rozando o quedándose frenado,Brake Caliper,Sistema de frenos,Síntoma literal del registro Zenodo
+s03_a,No cold air from vents,No sale aire frío por las rejillas,AC Compressor,Aire acondicionado,Síntoma literal del registro Zenodo
+s03_b,Loud noise when AC is on,Ruido fuerte al encender el aire acondicionado,AC Compressor,Aire acondicionado,Síntoma literal del registro Zenodo
+s04_a,No heat from vents,No sale aire caliente por las rejillas,Heater Core,Calefacción/refrigeración,Síntoma literal del registro Zenodo
+s04_b,Sweet smell in cabin,Olor dulce dentro del habitáculo,Heater Core,Calefacción/refrigeración,Síntoma literal del registro Zenodo
+s05_a,Engine overheating,El motor se sobrecalienta,Water Pump,Refrigeración del motor,Síntoma literal del registro Zenodo
+s05_b,Coolant leak near front of engine,Fuga de refrigerante cerca de la parte delantera del motor,Water Pump,Refrigeración del motor,Síntoma literal del registro Zenodo
+s06_a,Driveline vibration,Vibración de la transmisión,Universal Joint,Transmisión/árbol de transmisión,Síntoma literal del registro Zenodo
+s06_b,Clunking noise when shifting,Golpeteo al cambiar de marcha,Universal Joint,Transmisión/árbol de transmisión,Síntoma literal del registro Zenodo
+s07_a,Engine does not crank,El motor no gira al intentar arrancar,Starter Motor,Sistema eléctrico/arranque,Síntoma literal del registro Zenodo
+s07_b,Clicking sound when key is turned,Sonido de clic al girar la llave,Starter Motor,Sistema eléctrico/arranque,Síntoma literal del registro Zenodo
+s08_a,Wipers not working,Los limpiaparabrisas no funcionan,Wiper Motor,Sistema eléctrico/limpiaparabrisas,Síntoma literal del registro Zenodo
+s08_b,Wipers operate intermittently,Los limpiaparabrisas funcionan de forma intermitente,Wiper Motor,Sistema eléctrico/limpiaparabrisas,Síntoma literal del registro Zenodo
+s09_a,Rotten egg smell from exhaust,Olor a huevos podridos en el escape,Catalytic Converter,Sistema de emisiones,Síntoma literal del registro Zenodo
+s09_b,Check engine light on,Luz de Check Engine encendida,Catalytic Converter,Sistema de emisiones,Síntoma literal del registro Zenodo
+s10_a,Engine misfires,El motor presenta fallos de encendido,Ignition Wire Set,Sistema de encendido,Síntoma literal del registro Zenodo
+s10_b,Poor fuel economy,Consumo elevado de combustible,Ignition Wire Set,Sistema de encendido,Síntoma literal del registro Zenodo
+s11_a,Engine stalls at high speeds,El motor se apaga a altas velocidades,Fuel Filter,Sistema de alimentación,Síntoma literal del registro Zenodo
+s11_b,Poor acceleration,Mala aceleración,Fuel Filter,Sistema de alimentación,Síntoma literal del registro Zenodo
+s12_a,Oil leaks,Fugas de aceite,PCV Valve,Componentes del motor,Síntoma literal del registro Zenodo
+s12_b,Rough idle,Ralentí irregular,PCV Valve,Componentes del motor,Síntoma literal del registro Zenodo
+s13_a,Engine sputters at high speeds,El motor da tirones a altas velocidades,Fuel Pump,Sistema de combustible,Síntoma literal del registro Zenodo
+s13_b,Loss of power,Pérdida de potencia,Fuel Pump,Sistema de combustible,Síntoma literal del registro Zenodo
+s14_a,Erratic shifting,Cambios de marcha erráticos,Transmission Solenoid,Transmisión,Síntoma literal del registro Zenodo
+s14_b,Transmission won't shift gears,La transmisión no cambia de marcha,Transmission Solenoid,Transmisión,Síntoma literal del registro Zenodo
+s15_a,Grinding noise from wheels,Ruido de rozamiento/raspado en las ruedas,Wheel Bearing,Ruedas y neumáticos,Síntoma literal del registro Zenodo
+s15_b,Uneven tire wear,Desgaste irregular de los neumáticos,Wheel Bearing,Ruedas y neumáticos,Síntoma literal del registro Zenodo

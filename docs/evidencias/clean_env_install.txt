@@ -1,0 +1,16 @@
+﻿Intento de reproducibilidad en entorno limpio (ETAPA 8)
+Fecha: 2026-12-01
+Comando: python -m venv %TEMP%\diag_etapa8_clean; pip install -r requirements.txt; python -c "import ..."
+
+Resultado: PARCIAL / NO COMPLETADO POR TIMEOUT.
+- Se creó el venv limpio y comenzó la instalación desde requirements.txt.
+- La instalación descargó/instaló paquetes, pero excedió el timeout de 600s durante la instalación (detuvo en instalación de dependencias; matplotlib no quedó importado al comprobar).
+- No se pudo completar la verificación de imports en el entorno limpio dentro del tiempo disponible.
+
+Verificación alternativa realizada en .venv existente del proyecto:
+- Python 3.14.8
+- Imports OK: pandas 3.1.1, numpy 2.5.4, scikit-learn 1.9.1, joblib 1.6.0, matplotlib 3.11.2, seaborn 0.13.2, streamlit 1.67.0, pytest 9.2.0
+- pytest -q: 210 passed
+- manifest --check: ok=true, error_count=0, warning_count=0
+
+Conclusión: reproducibilidad en entorno limpio queda PENDIENTE de una ejecución completa con mayor tiempo/red estable.

@@ -1,0 +1,8 @@
+criterio,random_forest,q_learning
+Enfoque de aprendizaje,Supervisado (RandomForestClassifier guardado),Por refuerzo (Q-Learning tabular con tabla Q dispersa guardada)
+Información necesaria,Los 30 síntomas introducidos de una vez,Respuestas progresivas sobre síntomas observables
+Cantidad de interacciones,Una entrada de síntomas y una predicción,Preguntas sucesivas hasta diagnosticar (máximo 10)
+Métricas de clasificación,"Accuracy 0,8933, F1 macro 0,8933, F1 weighted 0,8933","Accuracy 0,6267, F1 macro 0,6263, F1 weighted 0,6263"
+Cantidad de preguntas,No aplica (clasificación directa),"Media 0,7160, máximo 10, completados 1,0000"
+Tiempo de inferencia,"0,3023 ms/caso (lote de 225)","0,1292 ms/episodio (escenario principal)"
+Comportamiento con información parcial,"Accuracy 0,7689 con la mitad de síntomas presentes codificados como conocidos y 0,0667 sin síntomas; el desconocido se codifica como ausente","Accuracy 0,6267 con revelación parcial y 0,1200 sin información inicial; usa máscaras known_mask/positive_mask"

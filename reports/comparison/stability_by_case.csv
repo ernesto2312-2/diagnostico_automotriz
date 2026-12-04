@@ -1,0 +1,226 @@
+case_id,scenarios,distinct_predictions,modal_prediction,modal_agreement,all_scenarios_agree,correct_scenarios
+CASE-01-023,10,1,ABS Wheel Speed Sensor,1.0,True,10
+CASE-01-028,10,1,ABS Wheel Speed Sensor,1.0,True,10
+CASE-01-034,10,6,Ignition Wire Set,0.3,False,2
+CASE-01-036,10,1,ABS Wheel Speed Sensor,1.0,True,10
+CASE-01-048,10,4,ABS Wheel Speed Sensor,0.6,False,6
+CASE-01-053,10,1,ABS Wheel Speed Sensor,1.0,True,10
+CASE-01-064,10,5,ABS Wheel Speed Sensor,0.6,False,6
+CASE-01-070,10,7,Transmission Solenoid,0.4,False,0
+CASE-01-073,10,6,Wiper Motor,0.4,False,2
+CASE-01-077,10,1,ABS Wheel Speed Sensor,1.0,True,10
+CASE-01-081,10,1,ABS Wheel Speed Sensor,1.0,True,10
+CASE-01-085,10,5,Ignition Wire Set,0.4,False,2
+CASE-01-091,10,7,Catalytic Converter,0.3,False,1
+CASE-01-093,10,6,ABS Wheel Speed Sensor,0.3,False,3
+CASE-01-095,10,2,ABS Wheel Speed Sensor,0.6,False,6
+CASE-02-005,10,4,Brake Caliper,0.4,False,4
+CASE-02-006,10,1,Brake Caliper,1.0,True,10
+CASE-02-019,10,6,Brake Caliper,0.3,False,3
+CASE-02-023,10,7,Brake Caliper,0.3,False,3
+CASE-02-024,10,7,Brake Caliper,0.3,False,3
+CASE-02-028,10,1,Brake Caliper,1.0,True,10
+CASE-02-037,10,1,Brake Caliper,1.0,True,10
+CASE-02-065,10,7,PCV Valve,0.4,False,0
+CASE-02-072,10,1,Brake Caliper,1.0,True,10
+CASE-02-075,10,1,Brake Caliper,1.0,True,10
+CASE-02-078,10,2,ABS Wheel Speed Sensor,0.6,False,4
+CASE-02-083,10,2,Brake Caliper,0.6,False,6
+CASE-02-092,10,1,Brake Caliper,1.0,True,10
+CASE-02-094,10,2,Brake Caliper,0.6,False,6
+CASE-02-095,10,9,Heater Core,0.2,False,1
+CASE-03-003,10,1,AC Compressor,1.0,True,10
+CASE-03-004,10,1,AC Compressor,1.0,True,10
+CASE-03-005,10,6,AC Compressor,0.4,False,4
+CASE-03-016,10,1,AC Compressor,1.0,True,10
+CASE-03-018,10,1,AC Compressor,1.0,True,10
+CASE-03-023,10,1,AC Compressor,1.0,True,10
+CASE-03-041,10,8,AC Compressor,0.3,False,3
+CASE-03-047,10,1,AC Compressor,1.0,True,10
+CASE-03-049,10,1,AC Compressor,1.0,True,10
+CASE-03-056,10,1,AC Compressor,1.0,True,10
+CASE-03-074,10,1,AC Compressor,1.0,True,10
+CASE-03-082,10,5,AC Compressor,0.5,False,5
+CASE-03-088,10,1,AC Compressor,1.0,True,10
+CASE-03-089,10,1,AC Compressor,1.0,True,10
+CASE-03-097,10,5,Brake Caliper,0.4,False,0
+CASE-04-004,10,8,AC Compressor,0.2,False,1
+CASE-04-036,10,5,Heater Core,0.5,False,5
+CASE-04-046,10,1,Heater Core,1.0,True,10
+CASE-04-050,10,2,AC Compressor,0.5,False,5
+CASE-04-051,10,1,Heater Core,1.0,True,10
+CASE-04-062,10,1,Heater Core,1.0,True,10
+CASE-04-063,10,1,Heater Core,1.0,True,10
+CASE-04-064,10,4,Heater Core,0.6,False,6
+CASE-04-067,10,1,Heater Core,1.0,True,10
+CASE-04-075,10,6,Heater Core,0.4,False,4
+CASE-04-078,10,2,Heater Core,0.7,False,7
+CASE-04-084,10,8,Heater Core,0.3,False,3
+CASE-04-087,10,2,Heater Core,0.9,False,9
+CASE-04-093,10,2,Fuel Pump,0.7,False,3
+CASE-04-096,10,5,Heater Core,0.5,False,5
+CASE-05-002,10,3,Water Pump,0.5,False,5
+CASE-05-005,10,8,Water Pump,0.3,False,3
+CASE-05-009,10,1,Water Pump,1.0,True,10
+CASE-05-013,10,8,Transmission Solenoid,0.2,False,2
+CASE-05-030,10,1,Water Pump,1.0,True,10
+CASE-05-032,10,1,Water Pump,1.0,True,10
+CASE-05-043,10,2,Water Pump,0.7,False,7
+CASE-05-050,10,5,Water Pump,0.6,False,6
+CASE-05-051,10,8,Fuel Filter,0.2,False,1
+CASE-05-053,10,1,Water Pump,1.0,True,10
+CASE-05-068,10,1,Water Pump,1.0,True,10
+CASE-05-069,10,8,Water Pump,0.2,False,2
+CASE-05-071,10,2,Water Pump,0.6,False,6
+CASE-05-074,10,6,Brake Caliper,0.2,False,2
+CASE-05-084,10,2,Water Pump,0.8,False,8
+CASE-06-002,10,2,Wheel Bearing,0.6,False,4
+CASE-06-003,10,9,Ignition Wire Set,0.2,False,1
+CASE-06-012,10,4,Universal Joint,0.7,False,7
+CASE-06-017,10,1,Universal Joint,1.0,True,10
+CASE-06-024,10,8,AC Compressor,0.2,False,0
+CASE-06-033,10,5,Universal Joint,0.4,False,4
+CASE-06-038,10,1,Universal Joint,1.0,True,10
+CASE-06-049,10,1,Universal Joint,1.0,True,10
+CASE-06-059,10,4,Universal Joint,0.7,False,7
+CASE-06-071,10,1,Universal Joint,1.0,True,10
+CASE-06-075,10,4,Universal Joint,0.6,False,6
+CASE-06-076,10,1,Universal Joint,1.0,True,10
+CASE-06-082,10,1,Universal Joint,1.0,True,10
+CASE-06-085,10,2,PCV Valve,0.8,False,2
+CASE-06-093,10,6,Universal Joint,0.5,False,5
+CASE-07-007,10,7,Starter Motor,0.4,False,4
+CASE-07-013,10,3,Starter Motor,0.7,False,7
+CASE-07-015,10,1,Starter Motor,1.0,True,10
+CASE-07-017,10,3,Starter Motor,0.8,False,8
+CASE-07-024,10,1,Starter Motor,1.0,True,10
+CASE-07-034,10,1,Starter Motor,1.0,True,10
+CASE-07-035,10,8,Starter Motor,0.3,False,3
+CASE-07-039,10,6,Starter Motor,0.5,False,5
+CASE-07-049,10,7,Heater Core,0.2,False,2
+CASE-07-050,10,1,Starter Motor,1.0,True,10
+CASE-07-054,10,7,Catalytic Converter,0.2,False,2
+CASE-07-058,10,1,Starter Motor,1.0,True,10
+CASE-07-081,10,7,Starter Motor,0.4,False,4
+CASE-07-090,10,1,Starter Motor,1.0,True,10
+CASE-07-100,10,1,Starter Motor,1.0,True,10
+CASE-08-005,10,4,Transmission Solenoid,0.5,False,3
+CASE-08-007,10,6,Wiper Motor,0.3,False,3
+CASE-08-013,10,1,Wiper Motor,1.0,True,10
+CASE-08-014,10,1,Wiper Motor,1.0,True,10
+CASE-08-023,10,9,Water Pump,0.2,False,1
+CASE-08-032,10,7,Wiper Motor,0.3,False,3
+CASE-08-038,10,2,Universal Joint,0.5,False,5
+CASE-08-041,10,7,Universal Joint,0.3,False,2
+CASE-08-043,10,8,Catalytic Converter,0.2,False,0
+CASE-08-045,10,6,Wiper Motor,0.5,False,5
+CASE-08-046,10,4,Wiper Motor,0.7,False,7
+CASE-08-053,10,5,Transmission Solenoid,0.3,False,3
+CASE-08-064,10,7,Wiper Motor,0.4,False,4
+CASE-08-081,10,5,Wiper Motor,0.5,False,5
+CASE-08-091,10,2,Wiper Motor,0.7,False,7
+CASE-09-014,10,1,Catalytic Converter,1.0,True,10
+CASE-09-029,10,7,Catalytic Converter,0.4,False,4
+CASE-09-030,10,1,Catalytic Converter,1.0,True,10
+CASE-09-032,10,7,Catalytic Converter,0.3,False,3
+CASE-09-038,10,6,Catalytic Converter,0.3,False,3
+CASE-09-042,10,6,Water Pump,0.4,False,2
+CASE-09-043,10,8,Brake Caliper,0.2,False,1
+CASE-09-044,10,1,Catalytic Converter,1.0,True,10
+CASE-09-050,10,1,Catalytic Converter,1.0,True,10
+CASE-09-055,10,2,AC Compressor,0.9,False,0
+CASE-09-063,10,1,Catalytic Converter,1.0,True,10
+CASE-09-064,10,1,Catalytic Converter,1.0,True,10
+CASE-09-068,10,2,Catalytic Converter,0.7,False,7
+CASE-09-080,10,1,Catalytic Converter,1.0,True,10
+CASE-09-093,10,1,Catalytic Converter,1.0,True,10
+CASE-10-010,10,1,Ignition Wire Set,1.0,True,10
+CASE-10-011,10,3,Ignition Wire Set,0.6,False,6
+CASE-10-014,10,1,Ignition Wire Set,1.0,True,10
+CASE-10-016,10,6,ABS Wheel Speed Sensor,0.2,False,1
+CASE-10-020,10,1,Ignition Wire Set,1.0,True,10
+CASE-10-024,10,5,Ignition Wire Set,0.5,False,5
+CASE-10-035,10,6,PCV Valve,0.3,False,0
+CASE-10-043,10,5,Ignition Wire Set,0.3,False,3
+CASE-10-061,10,1,Ignition Wire Set,1.0,True,10
+CASE-10-062,10,8,Ignition Wire Set,0.2,False,2
+CASE-10-071,10,6,Ignition Wire Set,0.4,False,4
+CASE-10-072,10,1,Ignition Wire Set,1.0,True,10
+CASE-10-075,10,1,Ignition Wire Set,1.0,True,10
+CASE-10-079,10,7,PCV Valve,0.2,False,0
+CASE-10-087,10,7,Ignition Wire Set,0.4,False,4
+CASE-11-001,10,1,Fuel Filter,1.0,True,10
+CASE-11-012,10,8,Fuel Filter,0.2,False,2
+CASE-11-022,10,8,Fuel Filter,0.3,False,3
+CASE-11-026,10,5,Fuel Filter,0.6,False,6
+CASE-11-029,10,7,Fuel Pump,0.2,False,1
+CASE-11-030,10,8,Ignition Wire Set,0.2,False,1
+CASE-11-037,10,6,Fuel Filter,0.4,False,4
+CASE-11-043,10,1,Fuel Filter,1.0,True,10
+CASE-11-045,10,2,Wiper Motor,0.6,False,4
+CASE-11-046,10,1,Fuel Filter,1.0,True,10
+CASE-11-051,10,1,Fuel Filter,1.0,True,10
+CASE-11-057,10,5,Fuel Filter,0.4,False,4
+CASE-11-071,10,5,Fuel Filter,0.5,False,5
+CASE-11-073,10,1,Fuel Filter,1.0,True,10
+CASE-11-096,10,1,Fuel Filter,1.0,True,10
+CASE-12-001,10,1,PCV Valve,1.0,True,10
+CASE-12-006,10,1,PCV Valve,1.0,True,10
+CASE-12-016,10,7,PCV Valve,0.4,False,4
+CASE-12-019,10,9,Water Pump,0.2,False,1
+CASE-12-023,10,9,Heater Core,0.2,False,1
+CASE-12-024,10,7,PCV Valve,0.3,False,3
+CASE-12-025,10,9,Fuel Pump,0.2,False,1
+CASE-12-028,10,2,Wiper Motor,0.6,False,4
+CASE-12-031,10,8,ABS Wheel Speed Sensor,0.2,False,1
+CASE-12-051,10,1,PCV Valve,1.0,True,10
+CASE-12-053,10,6,PCV Valve,0.3,False,3
+CASE-12-071,10,1,PCV Valve,1.0,True,10
+CASE-12-075,10,8,Fuel Pump,0.2,False,2
+CASE-12-081,10,1,PCV Valve,1.0,True,10
+CASE-12-088,10,2,PCV Valve,0.6,False,6
+CASE-13-001,10,6,Fuel Pump,0.4,False,4
+CASE-13-008,10,1,Fuel Pump,1.0,True,10
+CASE-13-013,10,1,Fuel Pump,1.0,True,10
+CASE-13-020,10,1,Fuel Pump,1.0,True,10
+CASE-13-027,10,1,Fuel Pump,1.0,True,10
+CASE-13-041,10,1,Fuel Pump,1.0,True,10
+CASE-13-046,10,1,Fuel Pump,1.0,True,10
+CASE-13-048,10,5,Fuel Pump,0.3,False,3
+CASE-13-050,10,2,Fuel Pump,0.5,False,5
+CASE-13-066,10,1,Fuel Pump,1.0,True,10
+CASE-13-071,10,5,Fuel Pump,0.4,False,4
+CASE-13-078,10,2,Fuel Pump,0.5,False,5
+CASE-13-090,10,1,Fuel Pump,1.0,True,10
+CASE-13-091,10,7,Fuel Pump,0.3,False,3
+CASE-13-092,10,5,Fuel Pump,0.6,False,6
+CASE-14-004,10,5,PCV Valve,0.3,False,3
+CASE-14-005,10,3,Transmission Solenoid,0.8,False,8
+CASE-14-012,10,7,Transmission Solenoid,0.4,False,4
+CASE-14-022,10,5,Transmission Solenoid,0.6,False,6
+CASE-14-023,10,2,Transmission Solenoid,0.6,False,6
+CASE-14-027,10,1,Transmission Solenoid,1.0,True,10
+CASE-14-035,10,5,Transmission Solenoid,0.4,False,4
+CASE-14-043,10,8,Ignition Wire Set,0.2,False,1
+CASE-14-044,10,2,Transmission Solenoid,0.6,False,6
+CASE-14-057,10,1,Transmission Solenoid,1.0,True,10
+CASE-14-058,10,5,Transmission Solenoid,0.3,False,3
+CASE-14-072,10,8,Fuel Pump,0.2,False,1
+CASE-14-073,10,1,Transmission Solenoid,1.0,True,10
+CASE-14-076,10,1,Transmission Solenoid,1.0,True,10
+CASE-14-097,10,7,Transmission Solenoid,0.3,False,3
+CASE-15-003,10,1,Wheel Bearing,1.0,True,10
+CASE-15-019,10,9,ABS Wheel Speed Sensor,0.2,False,1
+CASE-15-024,10,7,AC Compressor,0.3,False,2
+CASE-15-025,10,1,Wheel Bearing,1.0,True,10
+CASE-15-027,10,4,Wheel Bearing,0.4,False,4
+CASE-15-031,10,1,Wheel Bearing,1.0,True,10
+CASE-15-035,10,7,Ignition Wire Set,0.2,False,2
+CASE-15-041,10,1,Wheel Bearing,1.0,True,10
+CASE-15-044,10,1,Wheel Bearing,1.0,True,10
+CASE-15-054,10,6,Wheel Bearing,0.4,False,4
+CASE-15-057,10,1,Wheel Bearing,1.0,True,10
+CASE-15-068,10,3,Wheel Bearing,0.5,False,5
+CASE-15-073,10,1,Wheel Bearing,1.0,True,10
+CASE-15-077,10,8,Heater Core,0.2,False,1
+CASE-15-087,10,1,Wheel Bearing,1.0,True,10

@@ -1,0 +1,46 @@
+{
+  "q_learning": {
+    "learning_rate": 0.1,
+    "discount_factor": 0.95,
+    "epsilon_initial": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.9995,
+    "seed": 42
+  },
+  "environment": {
+    "rewards": {
+      "question_cost": -0.2,
+      "correct_diagnosis": 10.0,
+      "incorrect_diagnosis": -10.0,
+      "max_questions": 10
+    },
+    "initial_reveal_fraction": 0.5,
+    "question_actions": 30,
+    "diagnosis_actions": 15,
+    "total_actions": 45,
+    "state_representation": "known_mask + positive_mask (30 bits cada una)",
+    "simulation": "dataset sintético; respuestas exactas a preguntas sobre síntomas"
+  },
+  "training": {
+    "episodes": 20000,
+    "seed": 42,
+    "window_size": 500
+  },
+  "validation_seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

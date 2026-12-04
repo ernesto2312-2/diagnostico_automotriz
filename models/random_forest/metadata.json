@@ -1,0 +1,179 @@
+{
+  "model_name": "RandomForestClassifier",
+  "artifact_version": "1.0",
+  "created_utc": "2026-11-22T20:41:38.380823+00:00",
+  "random_state": 42,
+  "feature_names": [
+    "s01_a",
+    "s01_b",
+    "s02_a",
+    "s02_b",
+    "s03_a",
+    "s03_b",
+    "s04_a",
+    "s04_b",
+    "s05_a",
+    "s05_b",
+    "s06_a",
+    "s06_b",
+    "s07_a",
+    "s07_b",
+    "s08_a",
+    "s08_b",
+    "s09_a",
+    "s09_b",
+    "s10_a",
+    "s10_b",
+    "s11_a",
+    "s11_b",
+    "s12_a",
+    "s12_b",
+    "s13_a",
+    "s13_b",
+    "s14_a",
+    "s14_b",
+    "s15_a",
+    "s15_b"
+  ],
+  "class_names": [
+    "ABS Wheel Speed Sensor",
+    "AC Compressor",
+    "Brake Caliper",
+    "Catalytic Converter",
+    "Fuel Filter",
+    "Fuel Pump",
+    "Heater Core",
+    "Ignition Wire Set",
+    "PCV Valve",
+    "Starter Motor",
+    "Transmission Solenoid",
+    "Universal Joint",
+    "Water Pump",
+    "Wheel Bearing",
+    "Wiper Motor"
+  ],
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 300,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "training_rows": 1050,
+  "validation_rows": 225,
+  "test_rows": 225,
+  "python_version": "3.14.8",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.1",
+  "selection_metric": "f1_macro_validation",
+  "selected_params": {
+    "n_estimators": 300,
+    "max_depth": null,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+  },
+  "validation_metrics": {
+    "accuracy": 0.9111111111111111,
+    "precision_macro": 0.9131442577030813,
+    "recall_macro": 0.9111111111111112,
+    "f1_macro": 0.9106737645002384
+  },
+  "test_metrics": {
+    "n_samples": 225,
+    "accuracy": 0.8933333333333333,
+    "precision_macro": 0.9014169000933706,
+    "recall_macro": 0.8933333333333333,
+    "f1_macro": 0.89327740325701
+  },
+  "baseline_test_metrics": {
+    "n_samples": 225,
+    "accuracy": 0.06666666666666667,
+    "precision_macro": 0.0044444444444444444,
+    "recall_macro": 0.06666666666666667,
+    "f1_macro": 0.008333333333333333
+  },
+  "sensitivity": {
+    "unseen_count": 90,
+    "seen_count": 135
+  },
+  "feature_importance_top_10": [
+    {
+      "rank": 1,
+      "feature": "s11_a",
+      "importance": 0.05288286023843081
+    },
+    {
+      "rank": 2,
+      "feature": "s06_a",
+      "importance": 0.05082569146492835
+    },
+    {
+      "rank": 3,
+      "feature": "s09_a",
+      "importance": 0.04446143305706089
+    },
+    {
+      "rank": 4,
+      "feature": "s05_a",
+      "importance": 0.04324042660463988
+    },
+    {
+      "rank": 5,
+      "feature": "s10_a",
+      "importance": 0.04225759917690573
+    },
+    {
+      "rank": 6,
+      "feature": "s12_a",
+      "importance": 0.0409672435591365
+    },
+    {
+      "rank": 7,
+      "feature": "s08_a",
+      "importance": 0.040660604548078745
+    },
+    {
+      "rank": 8,
+      "feature": "s07_a",
+      "importance": 0.039118561316110544
+    },
+    {
+      "rank": 9,
+      "feature": "s02_a",
+      "importance": 0.03754332551283222
+    },
+    {
+      "rank": 10,
+      "feature": "s02_b",
+      "importance": 0.037458245243157544
+    }
+  ],
+  "notes": [
+    "Modelo académico entrenado con datos sintéticos.",
+    "Las importancias de características no son relaciones causales.",
+    "La configuración se eligió con validation; test no participó en el ajuste.",
+    "El baseline es DummyClassifier(strategy='most_frequent')."
+  ],
+  "artifacts": {
+    "model": "models/random_forest/random_forest.joblib",
+    "metadata": "models/random_forest/metadata.json",
+    "metrics": "reports/random_forest_metrics.json",
+    "predictions": "reports/random_forest_test_predictions.csv"
+  }
+}

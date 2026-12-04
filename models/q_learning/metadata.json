@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "stage": 4,
+  "created_utc": "2026-11-29T14:57:21.417377+00:00",
+  "project": "Sistema inteligente de diagnóstico automotriz",
+  "feature_names": [
+    "s01_a",
+    "s01_b",
+    "s02_a",
+    "s02_b",
+    "s03_a",
+    "s03_b",
+    "s04_a",
+    "s04_b",
+    "s05_a",
+    "s05_b",
+    "s06_a",
+    "s06_b",
+    "s07_a",
+    "s07_b",
+    "s08_a",
+    "s08_b",
+    "s09_a",
+    "s09_b",
+    "s10_a",
+    "s10_b",
+    "s11_a",
+    "s11_b",
+    "s12_a",
+    "s12_b",
+    "s13_a",
+    "s13_b",
+    "s14_a",
+    "s14_b",
+    "s15_a",
+    "s15_b"
+  ],
+  "class_names": [
+    "ABS Wheel Speed Sensor",
+    "AC Compressor",
+    "Brake Caliper",
+    "Catalytic Converter",
+    "Fuel Filter",
+    "Fuel Pump",
+    "Heater Core",
+    "Ignition Wire Set",
+    "PCV Valve",
+    "Starter Motor",
+    "Transmission Solenoid",
+    "Universal Joint",
+    "Water Pump",
+    "Wheel Bearing",
+    "Wiper Motor"
+  ],
+  "seed": 42,
+  "episodes": 20000,
+  "hyperparameters": {
+    "learning_rate": 0.1,
+    "discount_factor": 0.95,
+    "epsilon_initial": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.9995,
+    "seed": 42
+  },
+  "reward_configuration": {
+    "question_cost": -0.2,
+    "correct_diagnosis": 10.0,
+    "incorrect_diagnosis": -10.0,
+    "max_questions": 10
+  },
+  "environment_configuration": {
+    "rewards": {
+      "question_cost": -0.2,
+      "correct_diagnosis": 10.0,
+      "incorrect_diagnosis": -10.0,
+      "max_questions": 10
+    },
+    "initial_reveal_fraction": 0.5,
+    "question_actions": 30,
+    "diagnosis_actions": 15,
+    "total_actions": 45,
+    "state_representation": "known_mask + positive_mask (30 bits cada una)",
+    "simulation": "dataset sintético; respuestas exactas a preguntas sobre síntomas"
+  },
+  "training_configuration": {
+    "episodes": 20000,
+    "seed": 42,
+    "window_size": 500
+  },
+  "training_summary": {
+    "episodes": 20000,
+    "first_window_mean_reward": -8.361600000000003,
+    "last_window_mean_reward": 3.3212,
+    "first_window_accuracy": 0.1,
+    "last_window_accuracy": 0.672,
+    "last_window_mean_questions": 0.594,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "overall_mean_reward": 1.0353200000000002,
+    "overall_mean_questions": 0.8484,
+    "overall_accuracy": 0.56025
+  },
+  "validation_summary": {
+    "n_samples": 675,
+    "accuracy": 0.6503703703703704,
+    "precision_macro": 0.6523867542039095,
+    "recall_macro": 0.6503703703703703,
+    "f1_macro": 0.6486060687957356,
+    "mean_questions": 0.6266666666666667,
+    "mean_reward": 2.8820740740740742,
+    "correct_diagnosis_rate": 0.6503703703703704,
+    "question_limit_rate": 0.002962962962962963,
+    "episodes": 675
+  },
+  "test_summary": {
+    "n_samples": 2250,
+    "accuracy": 0.624,
+    "precision_macro": 0.6239924805495496,
+    "recall_macro": 0.624,
+    "f1_macro": 0.6222148837757256,
+    "mean_questions": 0.716,
+    "mean_reward": 2.3368000000000007,
+    "correct_diagnosis_rate": 0.624,
+    "question_limit_rate": 0.0013333333333333333,
+    "episodes": 2250
+  },
+  "action_space": {
+    "questions": 30,
+    "diagnoses": 15,
+    "total": 45
+  },
+  "dataset": {
+    "rows": 1500,
+    "features": 30,
+    "classes": 15,
+    "train": 1050,
+    "validation": 225,
+    "test": 225,
+    "data_origin": "synthetic"
+  },
+  "notes": [
+    "Agente académico entrenado solo con datos sintéticos.",
+    "La etiqueta real solo la usa el entorno para calcular la recompensa final.",
+    "Las preguntas son sobre síntomas observables; no exigen pruebas mecánicas.",
+    "Validation no se usó para modificar hiperparámetros en esta ejecución.",
+    "Test no participó en entrenamiento ni ajuste; se evaluó tras fijar la configuración."
+  ],
+  "artifacts": {
+    "agent": "models/q_learning/agent.json",
+    "metadata": "models/q_learning/metadata.json",
+    "metrics": "reports/q_learning_metrics.json",
+    "training_history": "reports/q_learning_training_history.csv",
+    "plots": [
+      "reports/q_learning_training_reward.png",
+      "reports/q_learning_training_epsilon.png",
+      "reports/q_learning_training_questions.png",
+      "reports/q_learning_validation_test.png",
+      "reports/q_learning_validation_test_operations.png",
+      "reports/q_learning_comparison_random_forest.png",
+      "reports/q_learning_questions_behavior.png",
+      "reports/q_learning_confusion_test.png"
+    ]
+  }
+}

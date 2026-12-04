@@ -1,0 +1,16 @@
+clase_real,ABS Wheel Speed Sensor,AC Compressor,Brake Caliper,Catalytic Converter,Fuel Filter,Fuel Pump,Heater Core,Ignition Wire Set,PCV Valve,Starter Motor,Transmission Solenoid,Universal Joint,Water Pump,Wheel Bearing,Wiper Motor
+ABS Wheel Speed Sensor,14,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+AC Compressor,0,15,0,0,0,0,0,0,0,0,0,0,0,0,0
+Brake Caliper,1,0,11,0,0,0,1,0,1,1,0,0,0,0,0
+Catalytic Converter,0,0,0,14,0,0,0,0,0,0,0,0,0,0,1
+Fuel Filter,0,0,0,0,14,0,0,0,0,0,0,0,0,0,1
+Fuel Pump,0,0,0,0,0,15,0,0,0,0,0,0,0,0,0
+Heater Core,0,0,0,0,0,2,13,0,0,0,0,0,0,0,0
+Ignition Wire Set,0,0,0,0,0,0,0,15,0,0,0,0,0,0,0
+PCV Valve,0,0,0,0,0,0,4,0,11,0,0,0,0,0,0
+Starter Motor,0,0,0,0,0,0,0,1,0,14,0,0,0,0,0
+Transmission Solenoid,0,0,0,1,0,0,0,0,0,1,13,0,0,0,0
+Universal Joint,0,0,0,0,1,0,0,0,1,1,0,11,0,0,1
+Water Pump,1,0,0,0,0,0,0,0,0,0,0,0,14,0,0
+Wheel Bearing,0,0,0,0,0,0,0,0,1,0,0,0,0,14,0
+Wiper Motor,0,0,1,0,0,0,0,0,0,1,0,0,0,0,13

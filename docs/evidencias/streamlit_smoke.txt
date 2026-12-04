@@ -1,0 +1,33 @@
+﻿# Smoke test Streamlit (evidencia textual, ETAPA 8)
+Fecha: 2026-12-01
+Comando: .venv\Scripts\python.exe -m streamlit run src/interface/app.py --server.headless=true --server.port=8517 --browser.gatherUsageStats=false
+URL: http://localhost:8517/
+
+## Inicio
+- Título visible: "Prediagnóstico automotriz" / "Asistente de prediagnóstico automotriz".
+- Mensajes visibles: prototipo académico, datos sintéticos, prediagnóstico debe ser comprobado por mecánico.
+- Botón "Comenzar un diagnóstico" presente.
+
+## Diagnóstico - Random Forest
+- Selector muestra Random Forest y Q-Learning.
+- RF muestra formulario de 30 síntomas agrupados por sistema y contador "Síntomas marcados: 0 de 30".
+- Caso vacío: al pulsar "Obtener prediagnóstico" sin síntomas se muestra "Seleccione al menos un síntoma antes de continuar."
+- Caso válido (s09_a Olor a huevos podridos en el escape, s09_b Luz de Check Engine encendida): resultado "Catalytic Converter", sistema "Sistema de emisiones", método "Random Forest", advertencia de prediagnóstico orientativo/sintético.
+
+## Diagnóstico - Q-Learning
+- Modo Q-Learning muestra preguntas progresivas, contador "Preguntas respondidas: X de 10".
+- Caso guiado con respuestas reales (Catalytic Converter presentes: s09_a/s09_b): preguntas observadas s03_a(No), s09_b(Sí), s13_a(No), s15_a(No); tras 4 preguntas el asistente dispuso información y emitió prediagnóstico "AC Compressor" (resultado del agente, no etiqueta forzada). Se verificó flujo de finalización y reinicio.
+- Caso guiado ABS: s01_b(Sí), s12_b(No) -> prediagnóstico "ABS Wheel Speed Sensor" tras 2 preguntas. Flujo completado.
+
+## Evaluación
+- Página carga métricas históricas desde reports/comparison/metrics_summary.json.
+- Muestra tabla de protocolo común y 4 imágenes: Comparación de métricas, Matriz de confusión RF, Matriz de confusión Q-Learning, Variabilidad entre escenarios de Q-Learning.
+- Texto: "Random Forest recibe los 30 síntomas a la vez; Q-Learning decide con información parcial. No se comparan solo por Accuracy."
+
+## Información
+- Explica qué hace la app, dos formas de análisis, procedencia sintética del dataset y limitaciones.
+- Advierte que no es diagnóstico profesional y que comprobación del mecánico no reentrena modelos.
+
+## Observaciones
+- No se modificaron modelos ni dataset durante la prueba.
+- La captura PNG automatizada no fue posible por restricción de pestaña visible del navegador MCP; se conserva esta evidencia textual.

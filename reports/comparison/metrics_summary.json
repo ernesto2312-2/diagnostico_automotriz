@@ -1,0 +1,1318 @@
+{
+  "generated_utc": "2026-11-29T16:53:15.483496+00:00",
+  "protocol": {
+    "objective": "Comparación equivalente sobre los mismos 225 casos de test",
+    "random_forest_source": "random_forest_test_predictions.csv",
+    "q_learning_source": "q_learning_test_predictions.csv",
+    "primary_q_learning_scenario": 0,
+    "primary_q_learning_seed": 0,
+    "primary_predictions_per_model": 225,
+    "macro_average": true,
+    "additional_scenarios_purpose": "análisis complementario de robustez, no selección de escenario",
+    "retraining": false,
+    "hyperparameter_tuning": false,
+    "data_modified": false
+  },
+  "verification": {
+    "test_cases": 225,
+    "random_forest_predictions": 225,
+    "q_learning_episodes": 2250,
+    "q_learning_scenarios": 10,
+    "scenario_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "case_ids_match_dataset_order": true,
+    "case_ids_duplicated": 0,
+    "case_ids_missing": 0,
+    "true_labels_match_official_test": true,
+    "predicted_labels_in_valid_classes": true,
+    "split_id_overlaps": {
+      "train_vs_validation": 0,
+      "train_vs_test": 0,
+      "validation_vs_test": 0
+    },
+    "metadata_used_as_features": false,
+    "training_data_restriction": "Las pruebas de las etapas 3 y 4 comprueban que el ajuste usa solo train/validation; la ETAPA 5 no entrena ni ajusta modelos.",
+    "checks_passed": true
+  },
+  "primary_comparison": {
+    "random_forest": {
+      "n_samples": 225,
+      "accuracy": 0.8933333333333333,
+      "precision_macro": 0.9014169000933706,
+      "recall_macro": 0.8933333333333333,
+      "f1_macro": 0.89327740325701,
+      "labels": [
+        "ABS Wheel Speed Sensor",
+        "AC Compressor",
+        "Brake Caliper",
+        "Catalytic Converter",
+        "Fuel Filter",
+        "Fuel Pump",
+        "Heater Core",
+        "Ignition Wire Set",
+        "PCV Valve",
+        "Starter Motor",
+        "Transmission Solenoid",
+        "Universal Joint",
+        "Water Pump",
+        "Wheel Bearing",
+        "Wiper Motor"
+      ],
+      "classification_report": {
+        "ABS Wheel Speed Sensor": {
+          "precision": 0.875,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9032258064516129,
+          "support": 15.0
+        },
+        "AC Compressor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 15.0
+        },
+        "Brake Caliper": {
+          "precision": 0.9166666666666666,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8148148148148148,
+          "support": 15.0
+        },
+        "Catalytic Converter": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 15.0
+        },
+        "Fuel Filter": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 15.0
+        },
+        "Fuel Pump": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 15.0
+        },
+        "Heater Core": {
+          "precision": 0.7222222222222222,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.7878787878787878,
+          "support": 15.0
+        },
+        "Ignition Wire Set": {
+          "precision": 0.8823529411764706,
+          "recall": 1.0,
+          "f1-score": 0.9375,
+          "support": 15.0
+        },
+        "PCV Valve": {
+          "precision": 0.7857142857142857,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.7586206896551724,
+          "support": 15.0
+        },
+        "Starter Motor": {
+          "precision": 0.7777777777777778,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.8484848484848485,
+          "support": 15.0
+        },
+        "Transmission Solenoid": {
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9285714285714286,
+          "support": 15.0
+        },
+        "Universal Joint": {
+          "precision": 1.0,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.8461538461538461,
+          "support": 15.0
+        },
+        "Water Pump": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 15.0
+        },
+        "Wheel Bearing": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9655172413793104,
+          "support": 15.0
+        },
+        "Wiper Motor": {
+          "precision": 0.8125,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.8387096774193549,
+          "support": 15.0
+        },
+        "accuracy": 0.8933333333333333,
+        "macro avg": {
+          "precision": 0.9014169000933706,
+          "recall": 0.8933333333333333,
+          "f1-score": 0.89327740325701,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.9014169000933706,
+          "recall": 0.8933333333333333,
+          "f1-score": 0.8932774032570102,
+          "support": 225.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          11,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          13,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          11,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    "q_learning": {
+      "n_samples": 225,
+      "accuracy": 0.6266666666666667,
+      "precision_macro": 0.6420502161523832,
+      "recall_macro": 0.6266666666666667,
+      "f1_macro": 0.6263405418716549,
+      "labels": [
+        "ABS Wheel Speed Sensor",
+        "AC Compressor",
+        "Brake Caliper",
+        "Catalytic Converter",
+        "Fuel Filter",
+        "Fuel Pump",
+        "Heater Core",
+        "Ignition Wire Set",
+        "PCV Valve",
+        "Starter Motor",
+        "Transmission Solenoid",
+        "Universal Joint",
+        "Water Pump",
+        "Wheel Bearing",
+        "Wiper Motor"
+      ],
+      "classification_report": {
+        "ABS Wheel Speed Sensor": {
+          "precision": 0.8888888888888888,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.6666666666666666,
+          "support": 15.0
+        },
+        "AC Compressor": {
+          "precision": 0.75,
+          "recall": 0.8,
+          "f1-score": 0.7741935483870968,
+          "support": 15.0
+        },
+        "Brake Caliper": {
+          "precision": 0.7272727272727273,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.6153846153846154,
+          "support": 15.0
+        },
+        "Catalytic Converter": {
+          "precision": 0.625,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6451612903225806,
+          "support": 15.0
+        },
+        "Fuel Filter": {
+          "precision": 0.8,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.64,
+          "support": 15.0
+        },
+        "Fuel Pump": {
+          "precision": 0.5789473684210527,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.6470588235294118,
+          "support": 15.0
+        },
+        "Heater Core": {
+          "precision": 0.625,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6451612903225806,
+          "support": 15.0
+        },
+        "Ignition Wire Set": {
+          "precision": 0.6428571428571429,
+          "recall": 0.6,
+          "f1-score": 0.6206896551724138,
+          "support": 15.0
+        },
+        "PCV Valve": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.5517241379310345,
+          "support": 15.0
+        },
+        "Starter Motor": {
+          "precision": 0.5238095238095238,
+          "recall": 0.7333333333333333,
+          "f1-score": 0.6111111111111112,
+          "support": 15.0
+        },
+        "Transmission Solenoid": {
+          "precision": 0.5,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.5161290322580645,
+          "support": 15.0
+        },
+        "Universal Joint": {
+          "precision": 0.625,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.6451612903225806,
+          "support": 15.0
+        },
+        "Water Pump": {
+          "precision": 0.6,
+          "recall": 0.6,
+          "f1-score": 0.6,
+          "support": 15.0
+        },
+        "Wheel Bearing": {
+          "precision": 0.7058823529411765,
+          "recall": 0.8,
+          "f1-score": 0.75,
+          "support": 15.0
+        },
+        "Wiper Motor": {
+          "precision": 0.4666666666666667,
+          "recall": 0.4666666666666667,
+          "f1-score": 0.4666666666666667,
+          "support": 15.0
+        },
+        "accuracy": 0.6266666666666667,
+        "macro avg": {
+          "precision": 0.6420502161523832,
+          "recall": 0.6266666666666667,
+          "f1-score": 0.6263405418716549,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.6420502161523832,
+          "recall": 0.6266666666666667,
+          "f1-score": 0.626340541871655,
+          "support": 225.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          8,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          10,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          8,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          10,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          9,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          8,
+          0,
+          0,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          11,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          8,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          10,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          9,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          7
+        ]
+      ]
+    },
+    "note": "Una predicción por modelo y caso. Las métricas históricas de Q-Learning (2.250 episodios) se conservan en reports/q_learning_metrics.json y se reportan aquí como análisis complementario."
+  },
+  "per_class_metrics": [
+    {
+      "class": "ABS Wheel Speed Sensor",
+      "support": 15,
+      "random_forest_precision": 0.875,
+      "random_forest_recall": 0.9333333333333333,
+      "random_forest_f1": 0.9032258064516129,
+      "q_learning_precision": 0.8888888888888888,
+      "q_learning_recall": 0.5333333333333333,
+      "q_learning_f1": 0.6666666666666666,
+      "f1_difference_rf_minus_ql": 0.23655913978494625
+    },
+    {
+      "class": "AC Compressor",
+      "support": 15,
+      "random_forest_precision": 1.0,
+      "random_forest_recall": 1.0,
+      "random_forest_f1": 1.0,
+      "q_learning_precision": 0.75,
+      "q_learning_recall": 0.8,
+      "q_learning_f1": 0.7741935483870968,
+      "f1_difference_rf_minus_ql": 0.22580645161290325
+    },
+    {
+      "class": "Brake Caliper",
+      "support": 15,
+      "random_forest_precision": 0.9166666666666666,
+      "random_forest_recall": 0.7333333333333333,
+      "random_forest_f1": 0.8148148148148148,
+      "q_learning_precision": 0.7272727272727273,
+      "q_learning_recall": 0.5333333333333333,
+      "q_learning_f1": 0.6153846153846154,
+      "f1_difference_rf_minus_ql": 0.19943019943019935
+    },
+    {
+      "class": "Catalytic Converter",
+      "support": 15,
+      "random_forest_precision": 0.9333333333333333,
+      "random_forest_recall": 0.9333333333333333,
+      "random_forest_f1": 0.9333333333333333,
+      "q_learning_precision": 0.625,
+      "q_learning_recall": 0.6666666666666666,
+      "q_learning_f1": 0.6451612903225806,
+      "f1_difference_rf_minus_ql": 0.2881720430107527
+    },
+    {
+      "class": "Fuel Filter",
+      "support": 15,
+      "random_forest_precision": 0.9333333333333333,
+      "random_forest_recall": 0.9333333333333333,
+      "random_forest_f1": 0.9333333333333333,
+      "q_learning_precision": 0.8,
+      "q_learning_recall": 0.5333333333333333,
+      "q_learning_f1": 0.64,
+      "f1_difference_rf_minus_ql": 0.29333333333333333
+    },
+    {
+      "class": "Fuel Pump",
+      "support": 15,
+      "random_forest_precision": 0.8823529411764706,
+      "random_forest_recall": 1.0,
+      "random_forest_f1": 0.9375,
+      "q_learning_precision": 0.5789473684210527,
+      "q_learning_recall": 0.7333333333333333,
+      "q_learning_f1": 0.6470588235294118,
+      "f1_difference_rf_minus_ql": 0.2904411764705882
+    },
+    {
+      "class": "Heater Core",
+      "support": 15,
+      "random_forest_precision": 0.7222222222222222,
+      "random_forest_recall": 0.8666666666666667,
+      "random_forest_f1": 0.7878787878787878,
+      "q_learning_precision": 0.625,
+      "q_learning_recall": 0.6666666666666666,
+      "q_learning_f1": 0.6451612903225806,
+      "f1_difference_rf_minus_ql": 0.14271749755620722
+    },
+    {
+      "class": "Ignition Wire Set",
+      "support": 15,
+      "random_forest_precision": 0.8823529411764706,
+      "random_forest_recall": 1.0,
+      "random_forest_f1": 0.9375,
+      "q_learning_precision": 0.6428571428571429,
+      "q_learning_recall": 0.6,
+      "q_learning_f1": 0.6206896551724138,
+      "f1_difference_rf_minus_ql": 0.3168103448275862
+    },
+    {
+      "class": "PCV Valve",
+      "support": 15,
+      "random_forest_precision": 0.7857142857142857,
+      "random_forest_recall": 0.7333333333333333,
+      "random_forest_f1": 0.7586206896551724,
+      "q_learning_precision": 0.5714285714285714,
+      "q_learning_recall": 0.5333333333333333,
+      "q_learning_f1": 0.5517241379310345,
+      "f1_difference_rf_minus_ql": 0.2068965517241379
+    },
+    {
+      "class": "Starter Motor",
+      "support": 15,
+      "random_forest_precision": 0.7777777777777778,
+      "random_forest_recall": 0.9333333333333333,
+      "random_forest_f1": 0.8484848484848485,
+      "q_learning_precision": 0.5238095238095238,
+      "q_learning_recall": 0.7333333333333333,
+      "q_learning_f1": 0.6111111111111112,
+      "f1_difference_rf_minus_ql": 0.23737373737373735
+    },
+    {
+      "class": "Transmission Solenoid",
+      "support": 15,
+      "random_forest_precision": 1.0,
+      "random_forest_recall": 0.8666666666666667,
+      "random_forest_f1": 0.9285714285714286,
+      "q_learning_precision": 0.5,
+      "q_learning_recall": 0.5333333333333333,
+      "q_learning_f1": 0.5161290322580645,
+      "f1_difference_rf_minus_ql": 0.4124423963133641
+    },
+    {
+      "class": "Universal Joint",
+      "support": 15,
+      "random_forest_precision": 1.0,
+      "random_forest_recall": 0.7333333333333333,
+      "random_forest_f1": 0.8461538461538461,
+      "q_learning_precision": 0.625,
+      "q_learning_recall": 0.6666666666666666,
+      "q_learning_f1": 0.6451612903225806,
+      "f1_difference_rf_minus_ql": 0.20099255583126552
+    },
+    {
+      "class": "Water Pump",
+      "support": 15,
+      "random_forest_precision": 1.0,
+      "random_forest_recall": 0.9333333333333333,
+      "random_forest_f1": 0.9655172413793104,
+      "q_learning_precision": 0.6,
+      "q_learning_recall": 0.6,
+      "q_learning_f1": 0.6,
+      "f1_difference_rf_minus_ql": 0.3655172413793104
+    },
+    {
+      "class": "Wheel Bearing",
+      "support": 15,
+      "random_forest_precision": 1.0,
+      "random_forest_recall": 0.9333333333333333,
+      "random_forest_f1": 0.9655172413793104,
+      "q_learning_precision": 0.7058823529411765,
+      "q_learning_recall": 0.8,
+      "q_learning_f1": 0.75,
+      "f1_difference_rf_minus_ql": 0.2155172413793104
+    },
+    {
+      "class": "Wiper Motor",
+      "support": 15,
+      "random_forest_precision": 0.8125,
+      "random_forest_recall": 0.8666666666666667,
+      "random_forest_f1": 0.8387096774193549,
+      "q_learning_precision": 0.4666666666666667,
+      "q_learning_recall": 0.4666666666666667,
+      "q_learning_f1": 0.4666666666666667,
+      "f1_difference_rf_minus_ql": 0.3720430107526882
+    }
+  ],
+  "top_confusions": {
+    "Random Forest": [
+      {
+        "real": "PCV Valve",
+        "predicted": "Heater Core",
+        "cases": 4
+      },
+      {
+        "real": "Heater Core",
+        "predicted": "Fuel Pump",
+        "cases": 2
+      },
+      {
+        "real": "ABS Wheel Speed Sensor",
+        "predicted": "Ignition Wire Set",
+        "cases": 1
+      }
+    ],
+    "Q-Learning": [
+      {
+        "real": "ABS Wheel Speed Sensor",
+        "predicted": "Starter Motor",
+        "cases": 2
+      },
+      {
+        "real": "Brake Caliper",
+        "predicted": "Catalytic Converter",
+        "cases": 2
+      },
+      {
+        "real": "Brake Caliper",
+        "predicted": "Starter Motor",
+        "cases": 2
+      }
+    ]
+  },
+  "q_learning_complementary": {
+    "summary": {
+      "n_samples": 2250,
+      "accuracy": 0.624,
+      "precision_macro": 0.6239924805495496,
+      "recall_macro": 0.624,
+      "f1_macro": 0.6222148837757256,
+      "episodes": 2250,
+      "mean_questions": 0.716,
+      "median_questions": 0.0,
+      "max_questions": 10,
+      "question_limit_rate": 0.0013333333333333333,
+      "mean_reward": 2.3368000000000007,
+      "std_reward": 9.812563669092803,
+      "cases": 225,
+      "cases_with_identical_prediction": 93,
+      "rate_cases_with_identical_prediction": 0.41333333333333333,
+      "mean_distinct_predictions_per_case": 3.6266666666666665,
+      "mean_modal_agreement": 0.6586666666666667,
+      "scenario_accuracy_min": 0.5955555555555555,
+      "scenario_accuracy_max": 0.6533333333333333,
+      "scenario_accuracy_range": 0.05777777777777782,
+      "scenario_accuracy_std": 0.014900492990435749,
+      "share_episodes_without_questions": 0.6653333333333333
+    },
+    "scenarios": [
+      {
+        "scenario": 0,
+        "scenario_seed": 0,
+        "episodes": 225,
+        "accuracy": 0.6266666666666667,
+        "precision_macro": 0.6420502161523832,
+        "recall_macro": 0.6266666666666667,
+        "f1_macro": 0.6263405418716549,
+        "mean_questions": 0.6888888888888889,
+        "mean_reward": 2.3955555555555557,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 1,
+        "scenario_seed": 1,
+        "episodes": 225,
+        "accuracy": 0.6533333333333333,
+        "precision_macro": 0.6612229437229437,
+        "recall_macro": 0.6533333333333332,
+        "f1_macro": 0.6520192690622798,
+        "mean_questions": 0.68,
+        "mean_reward": 2.930666666666667,
+        "question_limit_rate": 0.008888888888888889
+      },
+      {
+        "scenario": 2,
+        "scenario_seed": 2,
+        "episodes": 225,
+        "accuracy": 0.6088888888888889,
+        "precision_macro": 0.6182145849792907,
+        "recall_macro": 0.6088888888888888,
+        "f1_macro": 0.6087271085593297,
+        "mean_questions": 0.8044444444444444,
+        "mean_reward": 2.0168888888888885,
+        "question_limit_rate": 0.0044444444444444444
+      },
+      {
+        "scenario": 3,
+        "scenario_seed": 3,
+        "episodes": 225,
+        "accuracy": 0.6133333333333333,
+        "precision_macro": 0.6309541009386211,
+        "recall_macro": 0.6133333333333333,
+        "f1_macro": 0.6121749653581191,
+        "mean_questions": 0.7955555555555556,
+        "mean_reward": 2.1075555555555554,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 4,
+        "scenario_seed": 4,
+        "episodes": 225,
+        "accuracy": 0.6311111111111111,
+        "precision_macro": 0.6439354754292836,
+        "recall_macro": 0.6311111111111111,
+        "f1_macro": 0.6294523975661801,
+        "mean_questions": 0.6533333333333333,
+        "mean_reward": 2.4915555555555557,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 5,
+        "scenario_seed": 5,
+        "episodes": 225,
+        "accuracy": 0.6266666666666667,
+        "precision_macro": 0.6374598329087494,
+        "recall_macro": 0.6266666666666667,
+        "f1_macro": 0.6256755680775289,
+        "mean_questions": 0.72,
+        "mean_reward": 2.3893333333333335,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 6,
+        "scenario_seed": 6,
+        "episodes": 225,
+        "accuracy": 0.5955555555555555,
+        "precision_macro": 0.5985555013728389,
+        "recall_macro": 0.5955555555555556,
+        "f1_macro": 0.594647610653794,
+        "mean_questions": 0.8666666666666667,
+        "mean_reward": 1.7377777777777779,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 7,
+        "scenario_seed": 7,
+        "episodes": 225,
+        "accuracy": 0.6222222222222222,
+        "precision_macro": 0.6327886781834151,
+        "recall_macro": 0.6222222222222222,
+        "f1_macro": 0.6184916863885349,
+        "mean_questions": 0.7155555555555555,
+        "mean_reward": 2.301333333333333,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 8,
+        "scenario_seed": 8,
+        "episodes": 225,
+        "accuracy": 0.6266666666666667,
+        "precision_macro": 0.6363706282823929,
+        "recall_macro": 0.6266666666666666,
+        "f1_macro": 0.6275143145693757,
+        "mean_questions": 0.6266666666666667,
+        "mean_reward": 2.408,
+        "question_limit_rate": 0.0
+      },
+      {
+        "scenario": 9,
+        "scenario_seed": 9,
+        "episodes": 225,
+        "accuracy": 0.6355555555555555,
+        "precision_macro": 0.6441252864782278,
+        "recall_macro": 0.6355555555555555,
+        "f1_macro": 0.6339662346538506,
+        "mean_questions": 0.6088888888888889,
+        "mean_reward": 2.5893333333333333,
+        "question_limit_rate": 0.0
+      }
+    ],
+    "questions_distribution": [
+      {
+        "questions": 0,
+        "episodes": 1497,
+        "accuracy": 0.7528390113560455,
+        "mean_reward": 5.056780227120909,
+        "question_limit_rate": 0.0,
+        "share": 0.6653333333333333
+      },
+      {
+        "questions": 1,
+        "episodes": 418,
+        "accuracy": 0.6004784688995215,
+        "mean_reward": 1.8095693779904314,
+        "question_limit_rate": 0.0,
+        "share": 0.18577777777777776
+      },
+      {
+        "questions": 2,
+        "episodes": 131,
+        "accuracy": 0.06870229007633588,
+        "mean_reward": -9.025954198473283,
+        "question_limit_rate": 0.0,
+        "share": 0.058222222222222224
+      },
+      {
+        "questions": 3,
+        "episodes": 71,
+        "accuracy": 0.09859154929577464,
+        "mean_reward": -8.628169014084508,
+        "question_limit_rate": 0.0,
+        "share": 0.03155555555555556
+      },
+      {
+        "questions": 4,
+        "episodes": 55,
+        "accuracy": 0.07272727272727272,
+        "mean_reward": -9.345454545454546,
+        "question_limit_rate": 0.0,
+        "share": 0.024444444444444446
+      },
+      {
+        "questions": 5,
+        "episodes": 26,
+        "accuracy": 0.07692307692307693,
+        "mean_reward": -9.461538461538462,
+        "question_limit_rate": 0.0,
+        "share": 0.011555555555555555
+      },
+      {
+        "questions": 6,
+        "episodes": 16,
+        "accuracy": 0.0625,
+        "mean_reward": -9.95,
+        "question_limit_rate": 0.0,
+        "share": 0.0071111111111111115
+      },
+      {
+        "questions": 7,
+        "episodes": 23,
+        "accuracy": 0.13043478260869565,
+        "mean_reward": -8.791304347826088,
+        "question_limit_rate": 0.0,
+        "share": 0.010222222222222223
+      },
+      {
+        "questions": 8,
+        "episodes": 9,
+        "accuracy": 0.0,
+        "mean_reward": -11.6,
+        "question_limit_rate": 0.0,
+        "share": 0.004
+      },
+      {
+        "questions": 9,
+        "episodes": 1,
+        "accuracy": 0.0,
+        "mean_reward": -11.8,
+        "question_limit_rate": 0.0,
+        "share": 0.00044444444444444447
+      },
+      {
+        "questions": 10,
+        "episodes": 3,
+        "accuracy": 0.0,
+        "mean_reward": -12.0,
+        "question_limit_rate": 1.0,
+        "share": 0.0013333333333333333
+      }
+    ],
+    "stability_by_case_rows": 225,
+    "note": "2.250 episodios sobre 225 casos; no son muestras independientes."
+  },
+  "reproducibility": {
+    "scenario": 0,
+    "scenario_seed": 0,
+    "replayed_episodes": 225,
+    "stored_episodes": 225,
+    "column_matches": {
+      "case_index": true,
+      "case_id": true,
+      "scenario": true,
+      "scenario_seed": true,
+      "true_class_index": true,
+      "predicted_class_index": true,
+      "correct": true,
+      "questions": true,
+      "reward": true,
+      "reached_question_limit": true
+    },
+    "reproduced_exactly": true,
+    "policy": "greedy (epsilon=0), sin actualizaciones Q",
+    "note": "Reevaluación del agente guardado; no hubo entrenamiento, ajuste ni modificación de models/q_learning/agent.json."
+  },
+  "historical_results_unchanged": {
+    "random_forest_test_accuracy": 0.8933333333333333,
+    "q_learning_test_accuracy_2250_episodes": 0.624,
+    "note": "Valores leídos de las etapas 3 y 4; no se sobrescribieron."
+  },
+  "limitations": [
+    "Dataset sintético con anclas muy diferenciadas y patrones repetidos.",
+    "Simulación de respuestas; no hay resultados de pruebas físicas reales.",
+    "Quince casos por clase en test: las diferencias por clase son sensibles a la muestra.",
+    "El escenario principal se fija por protocolo, no por rendimiento observado.",
+    "Q-Learning usa un estado disperso con generalización limitada."
+  ],
+  "artifacts": {
+    "directory": "reports/comparison",
+    "files": [
+      "reports/comparison/primary_predictions.csv",
+      "reports/comparison/per_class_metrics.csv",
+      "reports/comparison/confusion_random_forest.csv",
+      "reports/comparison/confusion_q_learning.csv",
+      "reports/comparison/scenario_metrics.csv",
+      "reports/comparison/question_distribution.csv",
+      "reports/comparison/stability_by_case.csv",
+      "reports/comparison/metrics_summary.json",
+      "reports/comparison/metrics_comparison.png",
+      "reports/comparison/confusion_random_forest.png",
+      "reports/comparison/confusion_q_learning.png",
+      "reports/comparison/q_learning_scenario_accuracy.png",
+      "reports/comparison/q_learning_question_distribution.png",
+      "reports/comparison/per_class_f1_comparison.png",
+      "reports/comparison/informe_etapa_5.md"
+    ]
+  }
+}

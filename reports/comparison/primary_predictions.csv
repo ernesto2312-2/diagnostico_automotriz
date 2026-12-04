@@ -1,0 +1,226 @@
+case_index,case_id,diagnosis_true,random_forest_pred,q_learning_pred,random_forest_correct,q_learning_correct,q_learning_questions,q_learning_reward
+0,CASE-01-023,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,1,9.8
+1,CASE-01-028,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,0,10.0
+2,CASE-01-034,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Ignition Wire Set,True,False,5,-11.0
+3,CASE-01-036,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,1,9.8
+4,CASE-01-048,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Wiper Motor,True,False,0,-10.0
+5,CASE-01-053,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,1,9.8
+6,CASE-01-064,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Water Pump,True,False,0,-10.0
+7,CASE-01-070,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Starter Motor,True,False,0,-10.0
+8,CASE-01-073,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,0,10.0
+9,CASE-01-077,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,1,9.8
+10,CASE-01-081,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,True,True,1,9.8
+11,CASE-01-085,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Starter Motor,True,False,0,-10.0
+12,CASE-01-091,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Catalytic Converter,True,False,6,-11.2
+13,CASE-01-093,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,Fuel Pump,True,False,1,-10.2
+14,CASE-01-095,ABS Wheel Speed Sensor,Ignition Wire Set,ABS Wheel Speed Sensor,False,True,1,9.8
+15,CASE-02-005,Brake Caliper,Brake Caliper,Wiper Motor,True,False,0,-10.0
+16,CASE-02-006,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+17,CASE-02-019,Brake Caliper,Brake Caliper,Ignition Wire Set,True,False,0,-10.0
+18,CASE-02-023,Brake Caliper,Brake Caliper,Starter Motor,True,False,0,-10.0
+19,CASE-02-024,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+20,CASE-02-028,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+21,CASE-02-037,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+22,CASE-02-065,Brake Caliper,PCV Valve,Catalytic Converter,False,False,1,-10.2
+23,CASE-02-072,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+24,CASE-02-075,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+25,CASE-02-078,Brake Caliper,ABS Wheel Speed Sensor,Brake Caliper,False,True,0,10.0
+26,CASE-02-083,Brake Caliper,Starter Motor,Starter Motor,False,False,0,-10.0
+27,CASE-02-092,Brake Caliper,Brake Caliper,Brake Caliper,True,True,0,10.0
+28,CASE-02-094,Brake Caliper,Brake Caliper,AC Compressor,True,False,0,-10.0
+29,CASE-02-095,Brake Caliper,Heater Core,Catalytic Converter,False,False,3,-10.6
+30,CASE-03-003,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+31,CASE-03-004,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+32,CASE-03-005,AC Compressor,AC Compressor,Transmission Solenoid,True,False,1,-10.2
+33,CASE-03-016,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+34,CASE-03-018,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+35,CASE-03-023,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+36,CASE-03-041,AC Compressor,AC Compressor,PCV Valve,True,False,5,-11.0
+37,CASE-03-047,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+38,CASE-03-049,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+39,CASE-03-056,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+40,CASE-03-074,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+41,CASE-03-082,AC Compressor,AC Compressor,AC Compressor,True,True,1,9.8
+42,CASE-03-088,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+43,CASE-03-089,AC Compressor,AC Compressor,AC Compressor,True,True,0,10.0
+44,CASE-03-097,AC Compressor,AC Compressor,Ignition Wire Set,True,False,0,-10.0
+45,CASE-04-004,Heater Core,Fuel Pump,Wiper Motor,False,False,2,-10.4
+46,CASE-04-036,Heater Core,Heater Core,Transmission Solenoid,True,False,2,-10.4
+47,CASE-04-046,Heater Core,Heater Core,Heater Core,True,True,1,9.8
+48,CASE-04-050,Heater Core,Heater Core,Heater Core,True,True,1,9.8
+49,CASE-04-051,Heater Core,Heater Core,Heater Core,True,True,0,10.0
+50,CASE-04-062,Heater Core,Heater Core,Heater Core,True,True,0,10.0
+51,CASE-04-063,Heater Core,Heater Core,Heater Core,True,True,1,9.8
+52,CASE-04-064,Heater Core,Heater Core,ABS Wheel Speed Sensor,True,False,4,-10.8
+53,CASE-04-067,Heater Core,Heater Core,Heater Core,True,True,0,10.0
+54,CASE-04-075,Heater Core,Heater Core,Heater Core,True,True,0,10.0
+55,CASE-04-078,Heater Core,Heater Core,Heater Core,True,True,1,9.8
+56,CASE-04-084,Heater Core,Heater Core,Heater Core,True,True,0,10.0
+57,CASE-04-087,Heater Core,Heater Core,Heater Core,True,True,0,10.0
+58,CASE-04-093,Heater Core,Fuel Pump,Fuel Pump,False,False,0,-10.0
+59,CASE-04-096,Heater Core,Heater Core,Transmission Solenoid,True,False,0,-10.0
+60,CASE-05-002,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+61,CASE-05-005,Water Pump,Water Pump,Heater Core,True,False,3,-10.6
+62,CASE-05-009,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+63,CASE-05-013,Water Pump,Water Pump,Catalytic Converter,True,False,0,-10.0
+64,CASE-05-030,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+65,CASE-05-032,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+66,CASE-05-043,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+67,CASE-05-050,Water Pump,Water Pump,Wheel Bearing,True,False,1,-10.2
+68,CASE-05-051,Water Pump,ABS Wheel Speed Sensor,Starter Motor,False,False,1,-10.2
+69,CASE-05-053,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+70,CASE-05-068,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+71,CASE-05-069,Water Pump,Water Pump,Wheel Bearing,True,False,2,-10.4
+72,CASE-05-071,Water Pump,Water Pump,Heater Core,True,False,0,-10.0
+73,CASE-05-074,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+74,CASE-05-084,Water Pump,Water Pump,Water Pump,True,True,0,10.0
+75,CASE-06-002,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+76,CASE-06-003,Universal Joint,Starter Motor,Ignition Wire Set,False,False,0,-10.0
+77,CASE-06-012,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+78,CASE-06-017,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+79,CASE-06-024,Universal Joint,Wiper Motor,Water Pump,False,False,2,-10.4
+80,CASE-06-033,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+81,CASE-06-038,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+82,CASE-06-049,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+83,CASE-06-059,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+84,CASE-06-071,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+85,CASE-06-075,Universal Joint,Universal Joint,Fuel Pump,True,False,2,-10.4
+86,CASE-06-076,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+87,CASE-06-082,Universal Joint,Universal Joint,Universal Joint,True,True,0,10.0
+88,CASE-06-085,Universal Joint,PCV Valve,PCV Valve,False,False,0,-10.0
+89,CASE-06-093,Universal Joint,Fuel Filter,PCV Valve,False,False,2,-10.4
+90,CASE-07-007,Starter Motor,Starter Motor,Starter Motor,True,True,3,9.4
+91,CASE-07-013,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+92,CASE-07-015,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+93,CASE-07-017,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+94,CASE-07-024,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+95,CASE-07-034,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+96,CASE-07-035,Starter Motor,Starter Motor,Fuel Pump,True,False,1,-10.2
+97,CASE-07-039,Starter Motor,Starter Motor,PCV Valve,True,False,0,-10.0
+98,CASE-07-049,Starter Motor,Starter Motor,PCV Valve,True,False,7,-11.4
+99,CASE-07-050,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+100,CASE-07-054,Starter Motor,Ignition Wire Set,Starter Motor,False,True,7,8.6
+101,CASE-07-058,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+102,CASE-07-081,Starter Motor,Starter Motor,Universal Joint,True,False,1,-10.2
+103,CASE-07-090,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+104,CASE-07-100,Starter Motor,Starter Motor,Starter Motor,True,True,0,10.0
+105,CASE-08-005,Wiper Motor,Wiper Motor,Transmission Solenoid,True,False,0,-10.0
+106,CASE-08-007,Wiper Motor,Wiper Motor,Brake Caliper,True,False,7,-11.4
+107,CASE-08-013,Wiper Motor,Wiper Motor,Wiper Motor,True,True,0,10.0
+108,CASE-08-014,Wiper Motor,Wiper Motor,Wiper Motor,True,True,0,10.0
+109,CASE-08-023,Wiper Motor,Wiper Motor,Water Pump,True,False,1,-10.2
+110,CASE-08-032,Wiper Motor,Wiper Motor,Starter Motor,True,False,0,-10.0
+111,CASE-08-038,Wiper Motor,Wiper Motor,Universal Joint,True,False,0,-10.0
+112,CASE-08-041,Wiper Motor,Starter Motor,Wiper Motor,False,True,5,9.0
+113,CASE-08-043,Wiper Motor,Wiper Motor,Starter Motor,True,False,2,-10.4
+114,CASE-08-045,Wiper Motor,Wiper Motor,Wiper Motor,True,True,0,10.0
+115,CASE-08-046,Wiper Motor,Wiper Motor,Wiper Motor,True,True,0,10.0
+116,CASE-08-053,Wiper Motor,Wiper Motor,Transmission Solenoid,True,False,4,-10.8
+117,CASE-08-064,Wiper Motor,Wiper Motor,Fuel Filter,True,False,0,-10.0
+118,CASE-08-081,Wiper Motor,Wiper Motor,Wiper Motor,True,True,0,10.0
+119,CASE-08-091,Wiper Motor,Brake Caliper,Wiper Motor,False,True,0,10.0
+120,CASE-09-014,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,1,9.8
+121,CASE-09-029,Catalytic Converter,Catalytic Converter,Wiper Motor,True,False,0,-10.0
+122,CASE-09-030,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,0,10.0
+123,CASE-09-032,Catalytic Converter,Wiper Motor,Catalytic Converter,False,True,0,10.0
+124,CASE-09-038,Catalytic Converter,Catalytic Converter,Heater Core,True,False,0,-10.0
+125,CASE-09-042,Catalytic Converter,Catalytic Converter,Transmission Solenoid,True,False,1,-10.2
+126,CASE-09-043,Catalytic Converter,Catalytic Converter,Brake Caliper,True,False,0,-10.0
+127,CASE-09-044,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,1,9.8
+128,CASE-09-050,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,1,9.8
+129,CASE-09-055,Catalytic Converter,Catalytic Converter,AC Compressor,True,False,0,-10.0
+130,CASE-09-063,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,1,9.8
+131,CASE-09-064,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,1,9.8
+132,CASE-09-068,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,0,10.0
+133,CASE-09-080,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,1,9.8
+134,CASE-09-093,Catalytic Converter,Catalytic Converter,Catalytic Converter,True,True,0,10.0
+135,CASE-10-010,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,0,10.0
+136,CASE-10-011,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,0,10.0
+137,CASE-10-014,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,1,9.8
+138,CASE-10-016,Ignition Wire Set,Ignition Wire Set,Fuel Pump,True,False,2,-10.4
+139,CASE-10-020,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,1,9.8
+140,CASE-10-024,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,0,10.0
+141,CASE-10-035,Ignition Wire Set,Ignition Wire Set,Heater Core,True,False,3,-10.6
+142,CASE-10-043,Ignition Wire Set,Ignition Wire Set,Starter Motor,True,False,0,-10.0
+143,CASE-10-061,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,1,9.8
+144,CASE-10-062,Ignition Wire Set,Ignition Wire Set,Transmission Solenoid,True,False,0,-10.0
+145,CASE-10-071,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,0,10.0
+146,CASE-10-072,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,0,10.0
+147,CASE-10-075,Ignition Wire Set,Ignition Wire Set,Ignition Wire Set,True,True,0,10.0
+148,CASE-10-079,Ignition Wire Set,Ignition Wire Set,Fuel Filter,True,False,4,-10.8
+149,CASE-10-087,Ignition Wire Set,Ignition Wire Set,Water Pump,True,False,1,-10.2
+150,CASE-11-001,Fuel Filter,Fuel Filter,Fuel Filter,True,True,1,9.8
+151,CASE-11-012,Fuel Filter,Fuel Filter,Fuel Filter,True,True,0,10.0
+152,CASE-11-022,Fuel Filter,Fuel Filter,Wheel Bearing,True,False,0,-10.0
+153,CASE-11-026,Fuel Filter,Fuel Filter,Universal Joint,True,False,1,-10.2
+154,CASE-11-029,Fuel Filter,Fuel Filter,Water Pump,True,False,0,-10.0
+155,CASE-11-030,Fuel Filter,Fuel Filter,Starter Motor,True,False,4,-10.8
+156,CASE-11-037,Fuel Filter,Fuel Filter,Fuel Filter,True,True,0,10.0
+157,CASE-11-043,Fuel Filter,Fuel Filter,Fuel Filter,True,True,1,9.8
+158,CASE-11-045,Fuel Filter,Wiper Motor,Wiper Motor,False,False,0,-10.0
+159,CASE-11-046,Fuel Filter,Fuel Filter,Fuel Filter,True,True,1,9.8
+160,CASE-11-051,Fuel Filter,Fuel Filter,Fuel Filter,True,True,1,9.8
+161,CASE-11-057,Fuel Filter,Fuel Filter,Catalytic Converter,True,False,2,-10.4
+162,CASE-11-071,Fuel Filter,Fuel Filter,AC Compressor,True,False,1,-10.2
+163,CASE-11-073,Fuel Filter,Fuel Filter,Fuel Filter,True,True,1,9.8
+164,CASE-11-096,Fuel Filter,Fuel Filter,Fuel Filter,True,True,1,9.8
+165,CASE-12-001,PCV Valve,PCV Valve,PCV Valve,True,True,0,10.0
+166,CASE-12-006,PCV Valve,PCV Valve,PCV Valve,True,True,0,10.0
+167,CASE-12-016,PCV Valve,PCV Valve,PCV Valve,True,True,0,10.0
+168,CASE-12-019,PCV Valve,PCV Valve,Wheel Bearing,True,False,0,-10.0
+169,CASE-12-023,PCV Valve,Heater Core,Wiper Motor,False,False,2,-10.4
+170,CASE-12-024,PCV Valve,PCV Valve,Wheel Bearing,True,False,0,-10.0
+171,CASE-12-025,PCV Valve,Heater Core,Fuel Pump,False,False,1,-10.2
+172,CASE-12-028,PCV Valve,PCV Valve,PCV Valve,True,True,0,10.0
+173,CASE-12-031,PCV Valve,PCV Valve,Fuel Pump,True,False,0,-10.0
+174,CASE-12-051,PCV Valve,PCV Valve,PCV Valve,True,True,1,9.8
+175,CASE-12-053,PCV Valve,Heater Core,Universal Joint,False,False,1,-10.2
+176,CASE-12-071,PCV Valve,PCV Valve,PCV Valve,True,True,1,9.8
+177,CASE-12-075,PCV Valve,PCV Valve,Catalytic Converter,True,False,4,-10.8
+178,CASE-12-081,PCV Valve,PCV Valve,PCV Valve,True,True,1,9.8
+179,CASE-12-088,PCV Valve,Heater Core,PCV Valve,False,True,1,9.8
+180,CASE-13-001,Fuel Pump,Fuel Pump,Transmission Solenoid,True,False,4,-10.8
+181,CASE-13-008,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+182,CASE-13-013,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+183,CASE-13-020,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+184,CASE-13-027,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+185,CASE-13-041,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+186,CASE-13-046,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+187,CASE-13-048,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+188,CASE-13-050,Fuel Pump,Fuel Pump,Universal Joint,True,False,0,-10.0
+189,CASE-13-066,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+190,CASE-13-071,Fuel Pump,Fuel Pump,Brake Caliper,True,False,3,-10.6
+191,CASE-13-078,Fuel Pump,Fuel Pump,Water Pump,True,False,0,-10.0
+192,CASE-13-090,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+193,CASE-13-091,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+194,CASE-13-092,Fuel Pump,Fuel Pump,Fuel Pump,True,True,0,10.0
+195,CASE-14-004,Transmission Solenoid,Transmission Solenoid,PCV Valve,True,False,1,-10.2
+196,CASE-14-005,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+197,CASE-14-012,Transmission Solenoid,Transmission Solenoid,Wiper Motor,True,False,1,-10.2
+198,CASE-14-022,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+199,CASE-14-023,Transmission Solenoid,Starter Motor,Starter Motor,False,False,0,-10.0
+200,CASE-14-027,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+201,CASE-14-035,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+202,CASE-14-043,Transmission Solenoid,Transmission Solenoid,Ignition Wire Set,True,False,0,-10.0
+203,CASE-14-044,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+204,CASE-14-057,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+205,CASE-14-058,Transmission Solenoid,Transmission Solenoid,Heater Core,True,False,0,-10.0
+206,CASE-14-072,Transmission Solenoid,Catalytic Converter,Fuel Pump,False,False,2,-10.4
+207,CASE-14-073,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+208,CASE-14-076,Transmission Solenoid,Transmission Solenoid,Transmission Solenoid,True,True,0,10.0
+209,CASE-14-097,Transmission Solenoid,Transmission Solenoid,Universal Joint,True,False,1,-10.2
+210,CASE-15-003,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+211,CASE-15-019,Wheel Bearing,Wheel Bearing,Wiper Motor,True,False,3,-10.6
+212,CASE-15-024,Wheel Bearing,Wheel Bearing,AC Compressor,True,False,1,-10.2
+213,CASE-15-025,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+214,CASE-15-027,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+215,CASE-15-031,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+216,CASE-15-035,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+217,CASE-15-041,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+218,CASE-15-044,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+219,CASE-15-054,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+220,CASE-15-057,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+221,CASE-15-068,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+222,CASE-15-073,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0
+223,CASE-15-077,Wheel Bearing,PCV Valve,Heater Core,False,False,1,-10.2
+224,CASE-15-087,Wheel Bearing,Wheel Bearing,Wheel Bearing,True,True,0,10.0

@@ -1,0 +1,1799 @@
+{
+  "dataset": {
+    "rows": 1500,
+    "features": 30,
+    "classes": 15,
+    "train": 1050,
+    "validation": 225,
+    "test": 225,
+    "data_origin": "synthetic"
+  },
+  "selection": {
+    "criterion": "f1_macro_validation",
+    "selected_params": {
+      "n_estimators": 300,
+      "max_depth": null,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt"
+    },
+    "validation_metrics": {
+      "accuracy": 0.9111111111111111,
+      "precision_macro": 0.9131442577030813,
+      "recall_macro": 0.9111111111111112,
+      "f1_macro": 0.9106737645002384
+    },
+    "candidates": [
+      {
+        "params": {
+          "n_estimators": 300,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "accuracy": 0.9022222222222223,
+        "precision_macro": 0.9044123033828917,
+        "recall_macro": 0.9022222222222224,
+        "f1_macro": 0.9012144740481782
+      },
+      {
+        "params": {
+          "n_estimators": 500,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "accuracy": 0.9022222222222223,
+        "precision_macro": 0.9045191409897293,
+        "recall_macro": 0.9022222222222224,
+        "f1_macro": 0.9002573141232763
+      },
+      {
+        "params": {
+          "n_estimators": 300,
+          "max_depth": 12,
+          "min_samples_leaf": 1,
+          "max_features": "sqrt"
+        },
+        "accuracy": 0.8977777777777778,
+        "precision_macro": 0.9019939554769276,
+        "recall_macro": 0.8977777777777779,
+        "f1_macro": 0.8960794331080597
+      },
+      {
+        "params": {
+          "n_estimators": 300,
+          "max_depth": null,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt"
+        },
+        "accuracy": 0.9111111111111111,
+        "precision_macro": 0.9131442577030813,
+        "recall_macro": 0.9111111111111112,
+        "f1_macro": 0.9106737645002384
+      },
+      {
+        "params": {
+          "n_estimators": 300,
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "accuracy": 0.8933333333333333,
+        "precision_macro": 0.895320512820513,
+        "recall_macro": 0.8933333333333334,
+        "f1_macro": 0.8926574500768047
+      }
+    ]
+  },
+  "test": {
+    "n_samples": 225,
+    "accuracy": 0.8933333333333333,
+    "precision_macro": 0.9014169000933706,
+    "recall_macro": 0.8933333333333333,
+    "f1_macro": 0.89327740325701,
+    "labels": [
+      "ABS Wheel Speed Sensor",
+      "AC Compressor",
+      "Brake Caliper",
+      "Catalytic Converter",
+      "Fuel Filter",
+      "Fuel Pump",
+      "Heater Core",
+      "Ignition Wire Set",
+      "PCV Valve",
+      "Starter Motor",
+      "Transmission Solenoid",
+      "Universal Joint",
+      "Water Pump",
+      "Wheel Bearing",
+      "Wiper Motor"
+    ],
+    "classification_report": {
+      "ABS Wheel Speed Sensor": {
+        "precision": 0.875,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9032258064516129,
+        "support": 15.0
+      },
+      "AC Compressor": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Brake Caliper": {
+        "precision": 0.9166666666666666,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.8148148148148148,
+        "support": 15.0
+      },
+      "Catalytic Converter": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9333333333333333,
+        "support": 15.0
+      },
+      "Fuel Filter": {
+        "precision": 0.9333333333333333,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9333333333333333,
+        "support": 15.0
+      },
+      "Fuel Pump": {
+        "precision": 0.8823529411764706,
+        "recall": 1.0,
+        "f1-score": 0.9375,
+        "support": 15.0
+      },
+      "Heater Core": {
+        "precision": 0.7222222222222222,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.7878787878787878,
+        "support": 15.0
+      },
+      "Ignition Wire Set": {
+        "precision": 0.8823529411764706,
+        "recall": 1.0,
+        "f1-score": 0.9375,
+        "support": 15.0
+      },
+      "PCV Valve": {
+        "precision": 0.7857142857142857,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.7586206896551724,
+        "support": 15.0
+      },
+      "Starter Motor": {
+        "precision": 0.7777777777777778,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.8484848484848485,
+        "support": 15.0
+      },
+      "Transmission Solenoid": {
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.9285714285714286,
+        "support": 15.0
+      },
+      "Universal Joint": {
+        "precision": 1.0,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.8461538461538461,
+        "support": 15.0
+      },
+      "Water Pump": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9655172413793104,
+        "support": 15.0
+      },
+      "Wheel Bearing": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9655172413793104,
+        "support": 15.0
+      },
+      "Wiper Motor": {
+        "precision": 0.8125,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.8387096774193549,
+        "support": 15.0
+      },
+      "accuracy": 0.8933333333333333,
+      "macro avg": {
+        "precision": 0.9014169000933706,
+        "recall": 0.8933333333333333,
+        "f1-score": 0.89327740325701,
+        "support": 225.0
+      },
+      "weighted avg": {
+        "precision": 0.9014169000933706,
+        "recall": 0.8933333333333333,
+        "f1-score": 0.8932774032570102,
+        "support": 225.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        11,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        11,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        14,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        13,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        11,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        13
+      ]
+    ]
+  },
+  "baseline": {
+    "model": "DummyClassifier(strategy='most_frequent')",
+    "test": {
+      "n_samples": 225,
+      "accuracy": 0.06666666666666667,
+      "precision_macro": 0.0044444444444444444,
+      "recall_macro": 0.06666666666666667,
+      "f1_macro": 0.008333333333333333,
+      "labels": [
+        "ABS Wheel Speed Sensor",
+        "AC Compressor",
+        "Brake Caliper",
+        "Catalytic Converter",
+        "Fuel Filter",
+        "Fuel Pump",
+        "Heater Core",
+        "Ignition Wire Set",
+        "PCV Valve",
+        "Starter Motor",
+        "Transmission Solenoid",
+        "Universal Joint",
+        "Water Pump",
+        "Wheel Bearing",
+        "Wiper Motor"
+      ],
+      "classification_report": {
+        "ABS Wheel Speed Sensor": {
+          "precision": 0.06666666666666667,
+          "recall": 1.0,
+          "f1-score": 0.125,
+          "support": 15.0
+        },
+        "AC Compressor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Brake Caliper": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Catalytic Converter": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Fuel Filter": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Fuel Pump": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Heater Core": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Ignition Wire Set": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "PCV Valve": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Starter Motor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Transmission Solenoid": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Universal Joint": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Water Pump": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Wheel Bearing": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "Wiper Motor": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 15.0
+        },
+        "accuracy": 0.06666666666666667,
+        "macro avg": {
+          "precision": 0.0044444444444444444,
+          "recall": 0.06666666666666667,
+          "f1-score": 0.008333333333333333,
+          "support": 225.0
+        },
+        "weighted avg": {
+          "precision": 0.0044444444444444444,
+          "recall": 0.06666666666666667,
+          "f1-score": 0.008333333333333333,
+          "support": 225.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "sensitivity": {
+    "definition": "Casos de test cuyo patrón de 30 síntomas no aparece en train.",
+    "unseen_count": 90,
+    "seen_count": 135,
+    "unseen_metrics": {
+      "n_samples": 90,
+      "accuracy": 0.8111111111111111,
+      "precision_macro": 0.8398412698412698,
+      "recall_macro": 0.805079365079365,
+      "f1_macro": 0.805976800976801,
+      "labels": [
+        "ABS Wheel Speed Sensor",
+        "AC Compressor",
+        "Brake Caliper",
+        "Catalytic Converter",
+        "Fuel Filter",
+        "Fuel Pump",
+        "Heater Core",
+        "Ignition Wire Set",
+        "PCV Valve",
+        "Starter Motor",
+        "Transmission Solenoid",
+        "Universal Joint",
+        "Water Pump",
+        "Wheel Bearing",
+        "Wiper Motor"
+      ],
+      "classification_report": {
+        "ABS Wheel Speed Sensor": {
+          "precision": 0.875,
+          "recall": 0.875,
+          "f1-score": 0.875,
+          "support": 8.0
+        },
+        "AC Compressor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "Brake Caliper": {
+          "precision": 0.75,
+          "recall": 0.6,
+          "f1-score": 0.6666666666666666,
+          "support": 5.0
+        },
+        "Catalytic Converter": {
+          "precision": 0.8,
+          "recall": 0.8,
+          "f1-score": 0.8,
+          "support": 5.0
+        },
+        "Fuel Filter": {
+          "precision": 0.8571428571428571,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.8571428571428571,
+          "support": 7.0
+        },
+        "Fuel Pump": {
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1-score": 0.9230769230769231,
+          "support": 6.0
+        },
+        "Heater Core": {
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8333333333333334,
+          "support": 6.0
+        },
+        "Ignition Wire Set": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 6.0
+        },
+        "PCV Valve": {
+          "precision": 0.75,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.8,
+          "support": 7.0
+        },
+        "Starter Motor": {
+          "precision": 0.5,
+          "recall": 0.8,
+          "f1-score": 0.6153846153846154,
+          "support": 5.0
+        },
+        "Transmission Solenoid": {
+          "precision": 1.0,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.8333333333333334,
+          "support": 7.0
+        },
+        "Universal Joint": {
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1-score": 0.5714285714285714,
+          "support": 5.0
+        },
+        "Water Pump": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1-score": 0.9333333333333333,
+          "support": 8.0
+        },
+        "Wheel Bearing": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Wiper Motor": {
+          "precision": 0.625,
+          "recall": 0.7142857142857143,
+          "f1-score": 0.6666666666666666,
+          "support": 7.0
+        },
+        "accuracy": 0.8111111111111111,
+        "macro avg": {
+          "precision": 0.8398412698412698,
+          "recall": 0.805079365079365,
+          "f1-score": 0.805976800976801,
+          "support": 90.0
+        },
+        "weighted avg": {
+          "precision": 0.8390873015873015,
+          "recall": 0.8111111111111111,
+          "f1-score": 0.8104884004884005,
+          "support": 90.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "seen_metrics": {
+      "n_samples": 135,
+      "accuracy": 0.9481481481481482,
+      "precision_macro": 0.9516666666666667,
+      "recall_macro": 0.9475925925925925,
+      "f1_macro": 0.9462099693678641,
+      "labels": [
+        "ABS Wheel Speed Sensor",
+        "AC Compressor",
+        "Brake Caliper",
+        "Catalytic Converter",
+        "Fuel Filter",
+        "Fuel Pump",
+        "Heater Core",
+        "Ignition Wire Set",
+        "PCV Valve",
+        "Starter Motor",
+        "Transmission Solenoid",
+        "Universal Joint",
+        "Water Pump",
+        "Wheel Bearing",
+        "Wiper Motor"
+      ],
+      "classification_report": {
+        "ABS Wheel Speed Sensor": {
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1-score": 0.9333333333333333,
+          "support": 7.0
+        },
+        "AC Compressor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 11.0
+        },
+        "Brake Caliper": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 10.0
+        },
+        "Catalytic Converter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Fuel Filter": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Fuel Pump": {
+          "precision": 0.9,
+          "recall": 1.0,
+          "f1-score": 0.9473684210526315,
+          "support": 9.0
+        },
+        "Heater Core": {
+          "precision": 0.6666666666666666,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.7619047619047619,
+          "support": 9.0
+        },
+        "Ignition Wire Set": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 9.0
+        },
+        "PCV Valve": {
+          "precision": 0.8333333333333334,
+          "recall": 0.625,
+          "f1-score": 0.7142857142857143,
+          "support": 8.0
+        },
+        "Starter Motor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Transmission Solenoid": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "Universal Joint": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1-score": 0.9473684210526315,
+          "support": 10.0
+        },
+        "Water Pump": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 7.0
+        },
+        "Wheel Bearing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 11.0
+        },
+        "Wiper Motor": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 8.0
+        },
+        "accuracy": 0.9481481481481482,
+        "macro avg": {
+          "precision": 0.9516666666666667,
+          "recall": 0.9475925925925925,
+          "f1-score": 0.9462099693678641,
+          "support": 135.0
+        },
+        "weighted avg": {
+          "precision": 0.954753086419753,
+          "recall": 0.9481481481481482,
+          "f1-score": 0.9481011169900059,
+          "support": 135.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          8,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "feature_importance": [
+    {
+      "rank": 1,
+      "feature": "s11_a",
+      "importance": 0.05288286023843081
+    },
+    {
+      "rank": 2,
+      "feature": "s06_a",
+      "importance": 0.05082569146492835
+    },
+    {
+      "rank": 3,
+      "feature": "s09_a",
+      "importance": 0.04446143305706089
+    },
+    {
+      "rank": 4,
+      "feature": "s05_a",
+      "importance": 0.04324042660463988
+    },
+    {
+      "rank": 5,
+      "feature": "s10_a",
+      "importance": 0.04225759917690573
+    },
+    {
+      "rank": 6,
+      "feature": "s12_a",
+      "importance": 0.0409672435591365
+    },
+    {
+      "rank": 7,
+      "feature": "s08_a",
+      "importance": 0.040660604548078745
+    },
+    {
+      "rank": 8,
+      "feature": "s07_a",
+      "importance": 0.039118561316110544
+    },
+    {
+      "rank": 9,
+      "feature": "s02_a",
+      "importance": 0.03754332551283222
+    },
+    {
+      "rank": 10,
+      "feature": "s02_b",
+      "importance": 0.037458245243157544
+    },
+    {
+      "rank": 11,
+      "feature": "s01_a",
+      "importance": 0.03685328228723036
+    },
+    {
+      "rank": 12,
+      "feature": "s04_a",
+      "importance": 0.035989634167512365
+    },
+    {
+      "rank": 13,
+      "feature": "s13_b",
+      "importance": 0.035225080165614285
+    },
+    {
+      "rank": 14,
+      "feature": "s14_b",
+      "importance": 0.034250887173756545
+    },
+    {
+      "rank": 15,
+      "feature": "s03_a",
+      "importance": 0.03356863975418918
+    },
+    {
+      "rank": 16,
+      "feature": "s13_a",
+      "importance": 0.031959344319997134
+    },
+    {
+      "rank": 17,
+      "feature": "s15_a",
+      "importance": 0.03140028904043262
+    },
+    {
+      "rank": 18,
+      "feature": "s15_b",
+      "importance": 0.030481811389999607
+    },
+    {
+      "rank": 19,
+      "feature": "s04_b",
+      "importance": 0.029978445991606973
+    },
+    {
+      "rank": 20,
+      "feature": "s01_b",
+      "importance": 0.029533510875908508
+    },
+    {
+      "rank": 21,
+      "feature": "s14_a",
+      "importance": 0.028947368348955355
+    },
+    {
+      "rank": 22,
+      "feature": "s12_b",
+      "importance": 0.026734406529238676
+    },
+    {
+      "rank": 23,
+      "feature": "s07_b",
+      "importance": 0.02672738424541812
+    },
+    {
+      "rank": 24,
+      "feature": "s10_b",
+      "importance": 0.026583016080753148
+    },
+    {
+      "rank": 25,
+      "feature": "s08_b",
+      "importance": 0.02630486289260895
+    },
+    {
+      "rank": 26,
+      "feature": "s03_b",
+      "importance": 0.025976071450078676
+    },
+    {
+      "rank": 27,
+      "feature": "s09_b",
+      "importance": 0.023471219018357435
+    },
+    {
+      "rank": 28,
+      "feature": "s05_b",
+      "importance": 0.022665634496662708
+    },
+    {
+      "rank": 29,
+      "feature": "s11_b",
+      "importance": 0.018054326994893004
+    },
+    {
+      "rank": 30,
+      "feature": "s06_b",
+      "importance": 0.015878794055505
+    }
+  ],
+  "artifacts": {
+    "model": "models/random_forest/random_forest.joblib",
+    "metadata": "models/random_forest/metadata.json",
+    "hyperparameters": "reports/random_forest_hyperparameters.csv",
+    "feature_importance": "reports/random_forest_feature_importance.csv",
+    "test_predictions": "reports/random_forest_test_predictions.csv"
+  }
+}

@@ -1,0 +1,1120 @@
+{
+  "schema_version": "1.0",
+  "project": "Sistema inteligente de diagnóstico automotriz",
+  "stage": 2,
+  "created_utc": "2026-11-22T20:18:37.845876+00:00",
+  "python_version": "3.14.8",
+  "source": {
+    "name": "Automotive Faults Dataset for Diagnostic and Maintenance Systems",
+    "doi": "10.5281/zenodo.15626055",
+    "url": "https://doi.org/10.5281/zenodo.15626055",
+    "data_origin": "synthetic",
+    "generation_seed": 20261122
+  },
+  "files": {
+    "originals": [
+      {
+        "role": "dataset_original",
+        "path": "dataset_diagnostico_1500.csv",
+        "size_bytes": 155319,
+        "sha256": "7734f7805027381444cdf2dcc4405b4b88dc8e39c80c0914f3b97d6944cea91b"
+      },
+      {
+        "role": "catalogo_averias_original",
+        "path": "catalogo_averias.csv",
+        "size_bytes": 1535,
+        "sha256": "3b657d86a406263e24f1ed8b6bbea7955a1d42eba25060cc0bb53306550fa493"
+      },
+      {
+        "role": "catalogo_sintomas_original",
+        "path": "catalogo_sintomas.csv",
+        "size_bytes": 4207,
+        "sha256": "6a69b103127243be4ee0bc73c4c8954e75fd14e9b516b29ec1b00cb7dd9d0e04"
+      }
+    ],
+    "raw_copies": [
+      {
+        "role": "dataset_raw",
+        "path": "data/raw/dataset_diagnostico_1500.csv",
+        "size_bytes": 155319,
+        "sha256": "7734f7805027381444cdf2dcc4405b4b88dc8e39c80c0914f3b97d6944cea91b"
+      },
+      {
+        "role": "catalogo_averias_raw",
+        "path": "data/raw/catalogo_averias.csv",
+        "size_bytes": 1535,
+        "sha256": "3b657d86a406263e24f1ed8b6bbea7955a1d42eba25060cc0bb53306550fa493"
+      },
+      {
+        "role": "catalogo_sintomas_raw",
+        "path": "data/raw/catalogo_sintomas.csv",
+        "size_bytes": 4207,
+        "sha256": "6a69b103127243be4ee0bc73c4c8954e75fd14e9b516b29ec1b00cb7dd9d0e04"
+      }
+    ]
+  },
+  "provenance": {
+    "source_name": "Automotive Faults Dataset for Diagnostic and Maintenance Systems",
+    "source_doi": "10.5281/zenodo.15626055",
+    "source_url": "https://doi.org/10.5281/zenodo.15626055",
+    "generation_seed": 20261122,
+    "data_origin": "synthetic",
+    "notes": [
+      "El dataset es sintético; no representa diagnósticos reales.",
+      "Los catálogos conservan los nombres originales de Zenodo.",
+      "Las traducciones al español son etiquetas de interfaz."
+    ],
+    "generator": {
+      "role": "generador",
+      "path": "generar_dataset.py",
+      "size_bytes": 1437,
+      "sha256": "592671e03d0d973ef95428dba7e4ebdae55e00ef52e62fadb43eb16d20404c88"
+    },
+    "methodology": {
+      "role": "metodologia",
+      "path": "metodologia_y_limitaciones.md",
+      "size_bytes": 3510,
+      "sha256": "a1a19c8d33611927422095fa1e9e6b122cb33d3895bf88d0924c0d12bef318b3"
+    }
+  },
+  "dataset": {
+    "path": "data/raw/dataset_diagnostico_1500.csv",
+    "rows": 1500,
+    "columns": 34,
+    "feature_count": 30,
+    "class_count": 15,
+    "target": "diagnosis",
+    "metadata_columns": [
+      "case_id",
+      "split",
+      "diagnosis",
+      "data_origin"
+    ],
+    "feature_columns": [
+      "s01_a",
+      "s01_b",
+      "s02_a",
+      "s02_b",
+      "s03_a",
+      "s03_b",
+      "s04_a",
+      "s04_b",
+      "s05_a",
+      "s05_b",
+      "s06_a",
+      "s06_b",
+      "s07_a",
+      "s07_b",
+      "s08_a",
+      "s08_b",
+      "s09_a",
+      "s09_b",
+      "s10_a",
+      "s10_b",
+      "s11_a",
+      "s11_b",
+      "s12_a",
+      "s12_b",
+      "s13_a",
+      "s13_b",
+      "s14_a",
+      "s14_b",
+      "s15_a",
+      "s15_b"
+    ],
+    "encoding": "utf-8-sig",
+    "size_bytes": 155319,
+    "sha256": "7734f7805027381444cdf2dcc4405b4b88dc8e39c80c0914f3b97d6944cea91b"
+  },
+  "schema": [
+    {
+      "name": "case_id",
+      "role": "id",
+      "dtype": "str",
+      "nullable": false,
+      "allowed_values": null
+    },
+    {
+      "name": "split",
+      "role": "split",
+      "dtype": "str",
+      "nullable": false,
+      "allowed_values": [
+        "train",
+        "validation",
+        "test"
+      ]
+    },
+    {
+      "name": "s01_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s01_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s02_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s02_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s03_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s03_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s04_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s04_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s05_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s05_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s06_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s06_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s07_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s07_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s08_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s08_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s09_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s09_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s10_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s10_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s11_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s11_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s12_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s12_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s13_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s13_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s14_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s14_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s15_a",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "s15_b",
+      "role": "feature",
+      "dtype": "int64",
+      "nullable": false,
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "diagnosis",
+      "role": "target",
+      "dtype": "str",
+      "nullable": false,
+      "allowed_values": null
+    },
+    {
+      "name": "data_origin",
+      "role": "metadata",
+      "dtype": "str",
+      "nullable": false,
+      "allowed_values": [
+        "synthetic"
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "name": "ABS Wheel Speed Sensor",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "AC Compressor",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Brake Caliper",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Catalytic Converter",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Fuel Filter",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Fuel Pump",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Heater Core",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Ignition Wire Set",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "PCV Valve",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Starter Motor",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Transmission Solenoid",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Universal Joint",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Water Pump",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Wheel Bearing",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    },
+    {
+      "name": "Wiper Motor",
+      "train": 70,
+      "validation": 15,
+      "test": 15,
+      "total": 100
+    }
+  ],
+  "symptoms": [
+    {
+      "variable": "s01_a",
+      "symptom_original_zenodo": "ABS light stays on",
+      "symptom_es": "La luz del ABS permanece encendida",
+      "fault_class": "ABS Wheel Speed Sensor",
+      "system": "Sistema ABS",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s01_b",
+      "symptom_original_zenodo": "Erratic speedometer",
+      "symptom_es": "Velocímetro errático",
+      "fault_class": "ABS Wheel Speed Sensor",
+      "system": "Sistema ABS",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s02_a",
+      "symptom_original_zenodo": "Brake pulling to one side",
+      "symptom_es": "El vehículo se desvía hacia un lado al frenar",
+      "fault_class": "Brake Caliper",
+      "system": "Sistema de frenos",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s02_b",
+      "symptom_original_zenodo": "Brake dragging",
+      "symptom_es": "Freno rozando o quedándose frenado",
+      "fault_class": "Brake Caliper",
+      "system": "Sistema de frenos",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s03_a",
+      "symptom_original_zenodo": "No cold air from vents",
+      "symptom_es": "No sale aire frío por las rejillas",
+      "fault_class": "AC Compressor",
+      "system": "Aire acondicionado",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s03_b",
+      "symptom_original_zenodo": "Loud noise when AC is on",
+      "symptom_es": "Ruido fuerte al encender el aire acondicionado",
+      "fault_class": "AC Compressor",
+      "system": "Aire acondicionado",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s04_a",
+      "symptom_original_zenodo": "No heat from vents",
+      "symptom_es": "No sale aire caliente por las rejillas",
+      "fault_class": "Heater Core",
+      "system": "Calefacción/refrigeración",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s04_b",
+      "symptom_original_zenodo": "Sweet smell in cabin",
+      "symptom_es": "Olor dulce dentro del habitáculo",
+      "fault_class": "Heater Core",
+      "system": "Calefacción/refrigeración",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s05_a",
+      "symptom_original_zenodo": "Engine overheating",
+      "symptom_es": "El motor se sobrecalienta",
+      "fault_class": "Water Pump",
+      "system": "Refrigeración del motor",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s05_b",
+      "symptom_original_zenodo": "Coolant leak near front of engine",
+      "symptom_es": "Fuga de refrigerante cerca de la parte delantera del motor",
+      "fault_class": "Water Pump",
+      "system": "Refrigeración del motor",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s06_a",
+      "symptom_original_zenodo": "Driveline vibration",
+      "symptom_es": "Vibración de la transmisión",
+      "fault_class": "Universal Joint",
+      "system": "Transmisión/árbol de transmisión",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s06_b",
+      "symptom_original_zenodo": "Clunking noise when shifting",
+      "symptom_es": "Golpeteo al cambiar de marcha",
+      "fault_class": "Universal Joint",
+      "system": "Transmisión/árbol de transmisión",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s07_a",
+      "symptom_original_zenodo": "Engine does not crank",
+      "symptom_es": "El motor no gira al intentar arrancar",
+      "fault_class": "Starter Motor",
+      "system": "Sistema eléctrico/arranque",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s07_b",
+      "symptom_original_zenodo": "Clicking sound when key is turned",
+      "symptom_es": "Sonido de clic al girar la llave",
+      "fault_class": "Starter Motor",
+      "system": "Sistema eléctrico/arranque",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s08_a",
+      "symptom_original_zenodo": "Wipers not working",
+      "symptom_es": "Los limpiaparabrisas no funcionan",
+      "fault_class": "Wiper Motor",
+      "system": "Sistema eléctrico/limpiaparabrisas",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s08_b",
+      "symptom_original_zenodo": "Wipers operate intermittently",
+      "symptom_es": "Los limpiaparabrisas funcionan de forma intermitente",
+      "fault_class": "Wiper Motor",
+      "system": "Sistema eléctrico/limpiaparabrisas",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s09_a",
+      "symptom_original_zenodo": "Rotten egg smell from exhaust",
+      "symptom_es": "Olor a huevos podridos en el escape",
+      "fault_class": "Catalytic Converter",
+      "system": "Sistema de emisiones",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s09_b",
+      "symptom_original_zenodo": "Check engine light on",
+      "symptom_es": "Luz de Check Engine encendida",
+      "fault_class": "Catalytic Converter",
+      "system": "Sistema de emisiones",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s10_a",
+      "symptom_original_zenodo": "Engine misfires",
+      "symptom_es": "El motor presenta fallos de encendido",
+      "fault_class": "Ignition Wire Set",
+      "system": "Sistema de encendido",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s10_b",
+      "symptom_original_zenodo": "Poor fuel economy",
+      "symptom_es": "Consumo elevado de combustible",
+      "fault_class": "Ignition Wire Set",
+      "system": "Sistema de encendido",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s11_a",
+      "symptom_original_zenodo": "Engine stalls at high speeds",
+      "symptom_es": "El motor se apaga a altas velocidades",
+      "fault_class": "Fuel Filter",
+      "system": "Sistema de alimentación",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s11_b",
+      "symptom_original_zenodo": "Poor acceleration",
+      "symptom_es": "Mala aceleración",
+      "fault_class": "Fuel Filter",
+      "system": "Sistema de alimentación",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s12_a",
+      "symptom_original_zenodo": "Oil leaks",
+      "symptom_es": "Fugas de aceite",
+      "fault_class": "PCV Valve",
+      "system": "Componentes del motor",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s12_b",
+      "symptom_original_zenodo": "Rough idle",
+      "symptom_es": "Ralentí irregular",
+      "fault_class": "PCV Valve",
+      "system": "Componentes del motor",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s13_a",
+      "symptom_original_zenodo": "Engine sputters at high speeds",
+      "symptom_es": "El motor da tirones a altas velocidades",
+      "fault_class": "Fuel Pump",
+      "system": "Sistema de combustible",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s13_b",
+      "symptom_original_zenodo": "Loss of power",
+      "symptom_es": "Pérdida de potencia",
+      "fault_class": "Fuel Pump",
+      "system": "Sistema de combustible",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s14_a",
+      "symptom_original_zenodo": "Erratic shifting",
+      "symptom_es": "Cambios de marcha erráticos",
+      "fault_class": "Transmission Solenoid",
+      "system": "Transmisión",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s14_b",
+      "symptom_original_zenodo": "Transmission won't shift gears",
+      "symptom_es": "La transmisión no cambia de marcha",
+      "fault_class": "Transmission Solenoid",
+      "system": "Transmisión",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s15_a",
+      "symptom_original_zenodo": "Grinding noise from wheels",
+      "symptom_es": "Ruido de rozamiento/raspado en las ruedas",
+      "fault_class": "Wheel Bearing",
+      "system": "Ruedas y neumáticos",
+      "source_note": "Síntoma literal del registro Zenodo"
+    },
+    {
+      "variable": "s15_b",
+      "symptom_original_zenodo": "Uneven tire wear",
+      "symptom_es": "Desgaste irregular de los neumáticos",
+      "fault_class": "Wheel Bearing",
+      "system": "Ruedas y neumáticos",
+      "source_note": "Síntoma literal del registro Zenodo"
+    }
+  ],
+  "anchors": {
+    "ABS Wheel Speed Sensor": {
+      "diagnosis": "ABS Wheel Speed Sensor",
+      "variable_1": "s01_a",
+      "original_1": "ABS light stays on",
+      "variable_2": "s01_b",
+      "original_2": "Erratic speedometer",
+      "variables": [
+        "s01_a",
+        "s01_b"
+      ]
+    },
+    "AC Compressor": {
+      "diagnosis": "AC Compressor",
+      "variable_1": "s03_a",
+      "original_1": "No cold air from vents",
+      "variable_2": "s03_b",
+      "original_2": "Loud noise when AC is on",
+      "variables": [
+        "s03_a",
+        "s03_b"
+      ]
+    },
+    "Brake Caliper": {
+      "diagnosis": "Brake Caliper",
+      "variable_1": "s02_a",
+      "original_1": "Brake pulling to one side",
+      "variable_2": "s02_b",
+      "original_2": "Brake dragging",
+      "variables": [
+        "s02_a",
+        "s02_b"
+      ]
+    },
+    "Catalytic Converter": {
+      "diagnosis": "Catalytic Converter",
+      "variable_1": "s09_a",
+      "original_1": "Rotten egg smell from exhaust",
+      "variable_2": "s09_b",
+      "original_2": "Check engine light on",
+      "variables": [
+        "s09_a",
+        "s09_b"
+      ]
+    },
+    "Fuel Filter": {
+      "diagnosis": "Fuel Filter",
+      "variable_1": "s11_a",
+      "original_1": "Engine stalls at high speeds",
+      "variable_2": "s11_b",
+      "original_2": "Poor acceleration",
+      "variables": [
+        "s11_a",
+        "s11_b"
+      ]
+    },
+    "Fuel Pump": {
+      "diagnosis": "Fuel Pump",
+      "variable_1": "s13_a",
+      "original_1": "Engine sputters at high speeds",
+      "variable_2": "s13_b",
+      "original_2": "Loss of power",
+      "variables": [
+        "s13_a",
+        "s13_b"
+      ]
+    },
+    "Heater Core": {
+      "diagnosis": "Heater Core",
+      "variable_1": "s04_a",
+      "original_1": "No heat from vents",
+      "variable_2": "s04_b",
+      "original_2": "Sweet smell in cabin",
+      "variables": [
+        "s04_a",
+        "s04_b"
+      ]
+    },
+    "Ignition Wire Set": {
+      "diagnosis": "Ignition Wire Set",
+      "variable_1": "s10_a",
+      "original_1": "Engine misfires",
+      "variable_2": "s10_b",
+      "original_2": "Poor fuel economy",
+      "variables": [
+        "s10_a",
+        "s10_b"
+      ]
+    },
+    "PCV Valve": {
+      "diagnosis": "PCV Valve",
+      "variable_1": "s12_a",
+      "original_1": "Oil leaks",
+      "variable_2": "s12_b",
+      "original_2": "Rough idle",
+      "variables": [
+        "s12_a",
+        "s12_b"
+      ]
+    },
+    "Starter Motor": {
+      "diagnosis": "Starter Motor",
+      "variable_1": "s07_a",
+      "original_1": "Engine does not crank",
+      "variable_2": "s07_b",
+      "original_2": "Clicking sound when key is turned",
+      "variables": [
+        "s07_a",
+        "s07_b"
+      ]
+    },
+    "Transmission Solenoid": {
+      "diagnosis": "Transmission Solenoid",
+      "variable_1": "s14_a",
+      "original_1": "Erratic shifting",
+      "variable_2": "s14_b",
+      "original_2": "Transmission won't shift gears",
+      "variables": [
+        "s14_a",
+        "s14_b"
+      ]
+    },
+    "Universal Joint": {
+      "diagnosis": "Universal Joint",
+      "variable_1": "s06_a",
+      "original_1": "Driveline vibration",
+      "variable_2": "s06_b",
+      "original_2": "Clunking noise when shifting",
+      "variables": [
+        "s06_a",
+        "s06_b"
+      ]
+    },
+    "Water Pump": {
+      "diagnosis": "Water Pump",
+      "variable_1": "s05_a",
+      "original_1": "Engine overheating",
+      "variable_2": "s05_b",
+      "original_2": "Coolant leak near front of engine",
+      "variables": [
+        "s05_a",
+        "s05_b"
+      ]
+    },
+    "Wheel Bearing": {
+      "diagnosis": "Wheel Bearing",
+      "variable_1": "s15_a",
+      "original_1": "Grinding noise from wheels",
+      "variable_2": "s15_b",
+      "original_2": "Uneven tire wear",
+      "variables": [
+        "s15_a",
+        "s15_b"
+      ]
+    },
+    "Wiper Motor": {
+      "diagnosis": "Wiper Motor",
+      "variable_1": "s08_a",
+      "original_1": "Wipers not working",
+      "variable_2": "s08_b",
+      "original_2": "Wipers operate intermittently",
+      "variables": [
+        "s08_a",
+        "s08_b"
+      ]
+    }
+  },
+  "splits": {
+    "totals": {
+      "train": 1050,
+      "validation": 225,
+      "test": 225
+    },
+    "by_class": {
+      "ABS Wheel Speed Sensor": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "AC Compressor": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Brake Caliper": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Catalytic Converter": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Fuel Filter": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Fuel Pump": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Heater Core": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Ignition Wire Set": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "PCV Valve": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Starter Motor": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Transmission Solenoid": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Universal Joint": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Water Pump": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Wheel Bearing": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      },
+      "Wiper Motor": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+      }
+    }
+  },
+  "quality": {
+    "unique_symptom_patterns": 657,
+    "duplicate_pattern_rows": 843,
+    "full_duplicate_rows": 0,
+    "cross_split_patterns": 103,
+    "conflicting_label_patterns": 19
+  },
+  "q_learning_state": {
+    "symptom_count": 30,
+    "symptom_states": 1073741824,
+    "diagnostic_tests": 15,
+    "diagnosis_actions": 15,
+    "actions": 30,
+    "max_tests": 3,
+    "canonical_test_histories": 4091,
+    "theoretical_state_keys": 4392677801984,
+    "representation": "mascara_binaria_30_bits + historial_canonico_de_pruebas",
+    "q_table": "diccionario_disperso",
+    "notes": [
+      "2^30 = 1.073.741.824 estados de síntomas posibles.",
+      "Con hasta 3 pruebas canónicas de 15 posibles hay 4.091 historias.",
+      "El límite superior teórico es 4.392.677.801.984 claves de estado.",
+      "La tabla Q solo almacena estados visitados; nunca se asigna una matriz densa.",
+      "Conservar los 30 síntomas evita la pérdida de información de la agrupación en 5 sistemas, pero aumenta mucho la dispersión y reduce la generalización entre estados no vistos."
+    ]
+  },
+  "validation": {
+    "ok": true,
+    "error_count": 0,
+    "warning_count": 4,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "id.class_hint",
+        "message": "case_id incluye un prefijo que codifica la clase; es un identificador, no una característica predictora.",
+        "severity": "warning",
+        "column": "case_id"
+      },
+      {
+        "code": "duplicates.patterns",
+        "message": "Hay 657 patrones únicos de síntomas; 843 filas repiten un patrón anterior.",
+        "severity": "warning"
+      },
+      {
+        "code": "duplicates.cross_split",
+        "message": "103 patrones de síntomas aparecen en más de un split; el test no es completamente independiente a nivel de patrón.",
+        "severity": "warning"
+      },
+      {
+        "code": "duplicates.conflicting_labels",
+        "message": "19 patrones de síntomas aparecen asociados a más de una clase.",
+        "severity": "warning"
+      }
+    ]
+  }
+}

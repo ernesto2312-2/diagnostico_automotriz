@@ -1,0 +1,16 @@
+﻿diagnosis,system,symptom_1_original,symptom_2_original,zenodo_subcategory
+ABS Wheel Speed Sensor,Sistema ABS,ABS light stays on,Erratic speedometer,ABS Wheel Speed Sensor
+Brake Caliper,Sistema de frenos,Brake pulling to one side,Brake dragging,Brake Caliper
+AC Compressor,Aire acondicionado,No cold air from vents,Loud noise when AC is on,AC Compressor
+Heater Core,Calefacción/refrigeración,No heat from vents,Sweet smell in cabin,Heater Core
+Water Pump,Refrigeración del motor,Engine overheating,Coolant leak near front of engine,Water Pump
+Universal Joint,Transmisión/árbol de transmisión,Driveline vibration,Clunking noise when shifting,Universal Joint
+Starter Motor,Sistema eléctrico/arranque,Engine does not crank,Clicking sound when key is turned,Starter Motor
+Wiper Motor,Sistema eléctrico/limpiaparabrisas,Wipers not working,Wipers operate intermittently,Wiper Motor
+Catalytic Converter,Sistema de emisiones,Rotten egg smell from exhaust,Check engine light on,Catalytic Converter
+Ignition Wire Set,Sistema de encendido,Engine misfires,Poor fuel economy,Ignition Wire Set
+Fuel Filter,Sistema de alimentación,Engine stalls at high speeds,Poor acceleration,Fuel Filter
+PCV Valve,Componentes del motor,Oil leaks,Rough idle,PCV Valve
+Fuel Pump,Sistema de combustible,Engine sputters at high speeds,Loss of power,Fuel Pump
+Transmission Solenoid,Transmisión,Erratic shifting,Transmission won't shift gears,Transmission Solenoid
+Wheel Bearing,Ruedas y neumáticos,Grinding noise from wheels,Uneven tire wear,Wheel Bearing

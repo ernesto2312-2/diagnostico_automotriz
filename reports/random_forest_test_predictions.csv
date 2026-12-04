@@ -1,0 +1,226 @@
+case_id,diagnosis_true,diagnosis_pred,confidence,pattern_seen_in_train,correct
+CASE-01-023,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.9486828002441808,True,True
+CASE-01-028,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.7597989668918164,True,True
+CASE-01-034,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.7533861211572163,True,True
+CASE-01-036,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.9486828002441808,True,True
+CASE-01-048,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.6055580301519529,False,True
+CASE-01-053,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.9486828002441808,True,True
+CASE-01-064,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.6303281328594598,False,True
+CASE-01-070,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.5649934722212167,False,True
+CASE-01-073,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.7211981492599073,False,True
+CASE-01-077,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.9486828002441808,True,True
+CASE-01-081,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.5684076083241685,True,True
+CASE-01-085,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.5593284278502475,False,True
+CASE-01-091,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.4270782666736643,False,True
+CASE-01-093,ABS Wheel Speed Sensor,ABS Wheel Speed Sensor,0.7211981492599073,False,True
+CASE-01-095,ABS Wheel Speed Sensor,Ignition Wire Set,0.3807779644452419,False,False
+CASE-02-005,Brake Caliper,Brake Caliper,0.7255362471255388,False,True
+CASE-02-006,Brake Caliper,Brake Caliper,0.9714802310987635,True,True
+CASE-02-019,Brake Caliper,Brake Caliper,0.8135610922856333,True,True
+CASE-02-023,Brake Caliper,Brake Caliper,0.8649167889042121,False,True
+CASE-02-024,Brake Caliper,Brake Caliper,0.7605056538550181,True,True
+CASE-02-028,Brake Caliper,Brake Caliper,0.9714802310987635,True,True
+CASE-02-037,Brake Caliper,Brake Caliper,0.9714802310987635,True,True
+CASE-02-065,Brake Caliper,PCV Valve,0.3724966141122428,False,False
+CASE-02-072,Brake Caliper,Brake Caliper,0.9714802310987635,True,True
+CASE-02-075,Brake Caliper,Brake Caliper,0.9714802310987635,True,True
+CASE-02-078,Brake Caliper,ABS Wheel Speed Sensor,0.3753733892143899,True,False
+CASE-02-083,Brake Caliper,Starter Motor,0.5066076066494752,False,False
+CASE-02-092,Brake Caliper,Brake Caliper,0.9714802310987635,True,True
+CASE-02-094,Brake Caliper,Brake Caliper,0.4268188197517756,False,True
+CASE-02-095,Brake Caliper,Heater Core,0.17156832147906703,True,False
+CASE-03-003,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-004,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-005,AC Compressor,AC Compressor,0.6171616478169447,False,True
+CASE-03-016,AC Compressor,AC Compressor,0.6575302759458127,True,True
+CASE-03-018,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-023,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-041,AC Compressor,AC Compressor,0.5082537254981473,False,True
+CASE-03-047,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-049,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-056,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-074,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-082,AC Compressor,AC Compressor,0.7095335873857984,False,True
+CASE-03-088,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-089,AC Compressor,AC Compressor,0.9377205175376563,True,True
+CASE-03-097,AC Compressor,AC Compressor,0.2880291907995056,False,True
+CASE-04-004,Heater Core,Fuel Pump,0.41629246598129543,False,False
+CASE-04-036,Heater Core,Heater Core,0.7939390674539324,False,True
+CASE-04-046,Heater Core,Heater Core,0.9470435006816575,True,True
+CASE-04-050,Heater Core,Heater Core,0.4368277429846583,False,True
+CASE-04-051,Heater Core,Heater Core,0.9470435006816575,True,True
+CASE-04-062,Heater Core,Heater Core,0.9470435006816575,True,True
+CASE-04-063,Heater Core,Heater Core,0.9470435006816575,True,True
+CASE-04-064,Heater Core,Heater Core,0.7673484798622463,True,True
+CASE-04-067,Heater Core,Heater Core,0.9470435006816575,True,True
+CASE-04-075,Heater Core,Heater Core,0.6576009671003407,False,True
+CASE-04-078,Heater Core,Heater Core,0.5034320262396578,True,True
+CASE-04-084,Heater Core,Heater Core,0.732486084129055,False,True
+CASE-04-087,Heater Core,Heater Core,0.860960390173895,True,True
+CASE-04-093,Heater Core,Fuel Pump,0.47854923350342404,True,False
+CASE-04-096,Heater Core,Heater Core,0.6576009671003407,False,True
+CASE-05-002,Water Pump,Water Pump,0.7059094079476893,False,True
+CASE-05-005,Water Pump,Water Pump,0.6859799198627378,True,True
+CASE-05-009,Water Pump,Water Pump,0.9445742286152345,True,True
+CASE-05-013,Water Pump,Water Pump,0.41790773320108676,False,True
+CASE-05-030,Water Pump,Water Pump,0.9445742286152345,True,True
+CASE-05-032,Water Pump,Water Pump,0.9445742286152345,True,True
+CASE-05-043,Water Pump,Water Pump,0.5071333445260086,False,True
+CASE-05-050,Water Pump,Water Pump,0.6859799198627378,True,True
+CASE-05-051,Water Pump,ABS Wheel Speed Sensor,0.5049761731905203,False,False
+CASE-05-053,Water Pump,Water Pump,0.9445742286152345,True,True
+CASE-05-068,Water Pump,Water Pump,0.9445742286152345,True,True
+CASE-05-069,Water Pump,Water Pump,0.5427138311406959,False,True
+CASE-05-071,Water Pump,Water Pump,0.5418937348856449,False,True
+CASE-05-074,Water Pump,Water Pump,0.5492133927535506,False,True
+CASE-05-084,Water Pump,Water Pump,0.47506970994263736,False,True
+CASE-06-002,Universal Joint,Universal Joint,0.5036814795711806,False,True
+CASE-06-003,Universal Joint,Starter Motor,0.3657476591925984,False,False
+CASE-06-012,Universal Joint,Universal Joint,0.8785624788704075,True,True
+CASE-06-017,Universal Joint,Universal Joint,0.946948009816698,True,True
+CASE-06-024,Universal Joint,Wiper Motor,0.36189280670256824,False,False
+CASE-06-033,Universal Joint,Universal Joint,0.7082412715471064,False,True
+CASE-06-038,Universal Joint,Universal Joint,0.5257548359896586,True,True
+CASE-06-049,Universal Joint,Universal Joint,0.946948009816698,True,True
+CASE-06-059,Universal Joint,Universal Joint,0.7576988891626067,True,True
+CASE-06-071,Universal Joint,Universal Joint,0.946948009816698,True,True
+CASE-06-075,Universal Joint,Universal Joint,0.8785624788704075,True,True
+CASE-06-076,Universal Joint,Universal Joint,0.5257548359896586,True,True
+CASE-06-082,Universal Joint,Universal Joint,0.946948009816698,True,True
+CASE-06-085,Universal Joint,PCV Valve,0.6828098405238143,True,False
+CASE-06-093,Universal Joint,Fuel Filter,0.44440417954856637,False,False
+CASE-07-007,Starter Motor,Starter Motor,0.6585151562938266,False,True
+CASE-07-013,Starter Motor,Starter Motor,0.7100772946642624,True,True
+CASE-07-015,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-07-017,Starter Motor,Starter Motor,0.7100772946642624,True,True
+CASE-07-024,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-07-034,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-07-035,Starter Motor,Starter Motor,0.8503954443570368,False,True
+CASE-07-039,Starter Motor,Starter Motor,0.844923955328382,False,True
+CASE-07-049,Starter Motor,Starter Motor,0.7272081258389768,False,True
+CASE-07-050,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-07-054,Starter Motor,Ignition Wire Set,0.41287649952158584,False,False
+CASE-07-058,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-07-081,Starter Motor,Starter Motor,0.7640239292639104,True,True
+CASE-07-090,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-07-100,Starter Motor,Starter Motor,0.9481226739838582,True,True
+CASE-08-005,Wiper Motor,Wiper Motor,0.6613358287319347,False,True
+CASE-08-007,Wiper Motor,Wiper Motor,0.6817382903388554,True,True
+CASE-08-013,Wiper Motor,Wiper Motor,0.9559318056779877,True,True
+CASE-08-014,Wiper Motor,Wiper Motor,0.6971200890208197,True,True
+CASE-08-023,Wiper Motor,Wiper Motor,0.6754549077703338,True,True
+CASE-08-032,Wiper Motor,Wiper Motor,0.5837373855010888,False,True
+CASE-08-038,Wiper Motor,Wiper Motor,0.49778740488331463,True,True
+CASE-08-041,Wiper Motor,Starter Motor,0.3122207758197473,False,False
+CASE-08-043,Wiper Motor,Wiper Motor,0.3189550735281953,False,True
+CASE-08-045,Wiper Motor,Wiper Motor,0.6387081445333384,False,True
+CASE-08-046,Wiper Motor,Wiper Motor,0.8262540271463288,True,True
+CASE-08-053,Wiper Motor,Wiper Motor,0.7891459093863865,True,True
+CASE-08-064,Wiper Motor,Wiper Motor,0.5934228366334282,False,True
+CASE-08-081,Wiper Motor,Wiper Motor,0.7905402326168732,True,True
+CASE-08-091,Wiper Motor,Brake Caliper,0.4143525712916713,False,False
+CASE-09-014,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-09-029,Catalytic Converter,Catalytic Converter,0.7105195720336714,False,True
+CASE-09-030,Catalytic Converter,Catalytic Converter,0.8319631366964853,True,True
+CASE-09-032,Catalytic Converter,Wiper Motor,0.28328429200315863,False,False
+CASE-09-038,Catalytic Converter,Catalytic Converter,0.6553145146797951,False,True
+CASE-09-042,Catalytic Converter,Catalytic Converter,0.7834046246378972,False,True
+CASE-09-043,Catalytic Converter,Catalytic Converter,0.3784824997008083,False,True
+CASE-09-044,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-09-050,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-09-055,Catalytic Converter,Catalytic Converter,0.45162919585656663,True,True
+CASE-09-063,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-09-064,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-09-068,Catalytic Converter,Catalytic Converter,0.5419208496846158,True,True
+CASE-09-080,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-09-093,Catalytic Converter,Catalytic Converter,0.9609692984554812,True,True
+CASE-10-010,Ignition Wire Set,Ignition Wire Set,0.953003299884846,True,True
+CASE-10-011,Ignition Wire Set,Ignition Wire Set,0.4736318534203367,False,True
+CASE-10-014,Ignition Wire Set,Ignition Wire Set,0.953003299884846,True,True
+CASE-10-016,Ignition Wire Set,Ignition Wire Set,0.4312284477296392,False,True
+CASE-10-020,Ignition Wire Set,Ignition Wire Set,0.953003299884846,True,True
+CASE-10-024,Ignition Wire Set,Ignition Wire Set,0.7866401746333223,True,True
+CASE-10-035,Ignition Wire Set,Ignition Wire Set,0.5774236359470941,True,True
+CASE-10-043,Ignition Wire Set,Ignition Wire Set,0.5513121444781319,False,True
+CASE-10-061,Ignition Wire Set,Ignition Wire Set,0.953003299884846,True,True
+CASE-10-062,Ignition Wire Set,Ignition Wire Set,0.7680560867747859,False,True
+CASE-10-071,Ignition Wire Set,Ignition Wire Set,0.7680560867747859,False,True
+CASE-10-072,Ignition Wire Set,Ignition Wire Set,0.953003299884846,True,True
+CASE-10-075,Ignition Wire Set,Ignition Wire Set,0.953003299884846,True,True
+CASE-10-079,Ignition Wire Set,Ignition Wire Set,0.5774236359470941,True,True
+CASE-10-087,Ignition Wire Set,Ignition Wire Set,0.3622764629178728,False,True
+CASE-11-001,Fuel Filter,Fuel Filter,0.9566211673118827,True,True
+CASE-11-012,Fuel Filter,Fuel Filter,0.4791041236500867,False,True
+CASE-11-022,Fuel Filter,Fuel Filter,0.713439832249077,False,True
+CASE-11-026,Fuel Filter,Fuel Filter,0.8320061836766132,False,True
+CASE-11-029,Fuel Filter,Fuel Filter,0.8441730218375457,True,True
+CASE-11-030,Fuel Filter,Fuel Filter,0.567089369141173,False,True
+CASE-11-037,Fuel Filter,Fuel Filter,0.8441730218375457,True,True
+CASE-11-043,Fuel Filter,Fuel Filter,0.9566211673118827,True,True
+CASE-11-045,Fuel Filter,Wiper Motor,0.494382073554222,False,False
+CASE-11-046,Fuel Filter,Fuel Filter,0.9566211673118827,True,True
+CASE-11-051,Fuel Filter,Fuel Filter,0.5647781785830298,True,True
+CASE-11-057,Fuel Filter,Fuel Filter,0.5117299093405958,False,True
+CASE-11-071,Fuel Filter,Fuel Filter,0.6049661633964262,False,True
+CASE-11-073,Fuel Filter,Fuel Filter,0.9566211673118827,True,True
+CASE-11-096,Fuel Filter,Fuel Filter,0.9566211673118827,True,True
+CASE-12-001,PCV Valve,PCV Valve,0.8111347139700709,True,True
+CASE-12-006,PCV Valve,PCV Valve,0.9502643959147091,True,True
+CASE-12-016,PCV Valve,PCV Valve,0.7290646302500406,False,True
+CASE-12-019,PCV Valve,PCV Valve,0.37966196921497836,False,True
+CASE-12-023,PCV Valve,Heater Core,0.17156832147906703,True,False
+CASE-12-024,PCV Valve,PCV Valve,0.565808949136618,False,True
+CASE-12-025,PCV Valve,Heater Core,0.17156832147906703,True,False
+CASE-12-028,PCV Valve,PCV Valve,0.39748457241264495,False,True
+CASE-12-031,PCV Valve,PCV Valve,0.4343236537263874,False,True
+CASE-12-051,PCV Valve,PCV Valve,0.9502643959147091,True,True
+CASE-12-053,PCV Valve,Heater Core,0.17156832147906703,True,False
+CASE-12-071,PCV Valve,PCV Valve,0.9502643959147091,True,True
+CASE-12-075,PCV Valve,PCV Valve,0.6058383330447316,False,True
+CASE-12-081,PCV Valve,PCV Valve,0.767313412739684,True,True
+CASE-12-088,PCV Valve,Heater Core,0.4504227238110511,False,False
+CASE-13-001,Fuel Pump,Fuel Pump,0.7525582335590645,False,True
+CASE-13-008,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-013,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-020,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-027,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-041,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-046,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-048,Fuel Pump,Fuel Pump,0.831801264572316,False,True
+CASE-13-050,Fuel Pump,Fuel Pump,0.5650341628388597,False,True
+CASE-13-066,Fuel Pump,Fuel Pump,0.7349572450245153,True,True
+CASE-13-071,Fuel Pump,Fuel Pump,0.6713103908597947,False,True
+CASE-13-078,Fuel Pump,Fuel Pump,0.49282590087315525,False,True
+CASE-13-090,Fuel Pump,Fuel Pump,0.9534962112358268,True,True
+CASE-13-091,Fuel Pump,Fuel Pump,0.5987187471107851,False,True
+CASE-13-092,Fuel Pump,Fuel Pump,0.8463582031621871,True,True
+CASE-14-004,Transmission Solenoid,Transmission Solenoid,0.32852302073604683,False,True
+CASE-14-005,Transmission Solenoid,Transmission Solenoid,0.6205967882752446,False,True
+CASE-14-012,Transmission Solenoid,Transmission Solenoid,0.8527598842741515,True,True
+CASE-14-022,Transmission Solenoid,Transmission Solenoid,0.8800835187521511,True,True
+CASE-14-023,Transmission Solenoid,Starter Motor,0.39258601450132075,False,False
+CASE-14-027,Transmission Solenoid,Transmission Solenoid,0.9329723290569111,True,True
+CASE-14-035,Transmission Solenoid,Transmission Solenoid,0.581611728528821,False,True
+CASE-14-043,Transmission Solenoid,Transmission Solenoid,0.6493296034132298,True,True
+CASE-14-044,Transmission Solenoid,Transmission Solenoid,0.5669876964117263,True,True
+CASE-14-057,Transmission Solenoid,Transmission Solenoid,0.9329723290569111,True,True
+CASE-14-058,Transmission Solenoid,Transmission Solenoid,0.397809579420764,False,True
+CASE-14-072,Transmission Solenoid,Catalytic Converter,0.4558485107021939,False,False
+CASE-14-073,Transmission Solenoid,Transmission Solenoid,0.9329723290569111,True,True
+CASE-14-076,Transmission Solenoid,Transmission Solenoid,0.9329723290569111,True,True
+CASE-14-097,Transmission Solenoid,Transmission Solenoid,0.47947828184757174,False,True
+CASE-15-003,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-019,Wheel Bearing,Wheel Bearing,0.31473246380642755,False,True
+CASE-15-024,Wheel Bearing,Wheel Bearing,0.6093903204864309,False,True
+CASE-15-025,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-027,Wheel Bearing,Wheel Bearing,0.6093903204864309,False,True
+CASE-15-031,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-035,Wheel Bearing,Wheel Bearing,0.5715636655466682,True,True
+CASE-15-041,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-044,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-054,Wheel Bearing,Wheel Bearing,0.606386357071344,True,True
+CASE-15-057,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-068,Wheel Bearing,Wheel Bearing,0.6600434074189488,True,True
+CASE-15-073,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
+CASE-15-077,Wheel Bearing,PCV Valve,0.3402004426401911,False,False
+CASE-15-087,Wheel Bearing,Wheel Bearing,0.9176249911259698,True,True
